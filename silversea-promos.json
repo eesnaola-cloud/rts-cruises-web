@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:59:02.711Z",
+  "updatedAt": "2026-11-29T16:53:26.477Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -40,8 +40,8 @@
       "origin": "Copenhagen",
       "dates": "MAY 21 → JUN 5, 2027",
       "ship": "SILVER SPIRIT",
-      "priceFrom": 11700,
-      "priceNow": 7605,
+      "priceFrom": 12400,
+      "priceNow": 8060,
       "maxDiscount": 35,
       "label": "OFERTA · AHORRÁ 35%",
       "departureDate": "2027-05-21"
@@ -58,12 +58,12 @@
       "departureDate": "2027-03-24"
     },
     {
-      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
-      "origin": "Papeete (Tahiti)",
-      "dates": "FEB 14 → 21, 2027",
-      "ship": "SILVER WHISPER",
+      "route": "Singapore to Hong Kong",
+      "origin": "Singapore",
+      "dates": "FEB 14 → 28, 2027",
+      "ship": "SILVER MUSE",
       "priceFrom": null,
-      "priceNow": 3850,
+      "priceNow": 7750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-14"
@@ -80,15 +80,15 @@
       "departureDate": "2028-03-24"
     },
     {
-      "route": "Nice to Nice",
-      "origin": "Nice",
-      "dates": "APR 1 → 13, 2027",
-      "ship": "SILVER SHADOW",
+      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
+      "origin": "Papeete (Tahiti)",
+      "dates": "FEB 14 → 21, 2027",
+      "ship": "SILVER WHISPER",
       "priceFrom": null,
-      "priceNow": 7250,
+      "priceNow": 3850,
       "maxDiscount": 0,
       "label": "OFERTA",
-      "departureDate": "2027-04-01"
+      "departureDate": "2027-02-14"
     },
     {
       "route": "Bridgetown to San Juan",
@@ -96,7 +96,7 @@
       "dates": "DEC 21 → 29, 2026",
       "ship": "SILVER NOVA",
       "priceFrom": null,
-      "priceNow": 5150,
+      "priceNow": 5550,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2026-12-21"
@@ -183,8 +183,8 @@
       "origin": "Puerto Williams",
       "dates": "JAN 24 → FEB 2, 2027",
       "ship": "SILVER WIND",
-      "priceFrom": 29100,
-      "priceNow": 21825,
+      "priceFrom": 34300,
+      "priceNow": 25725,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-01-24"
