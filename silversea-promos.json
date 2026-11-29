@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:38:12.481Z",
+  "updatedAt": "2026-11-29T00:59:02.711Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -89,17 +89,6 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-04-01"
-    },
-    {
-      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
-      "origin": "Papeete (Tahiti)",
-      "dates": "NOV 29 → DEC 13, 2026",
-      "ship": "SILVER WHISPER",
-      "priceFrom": null,
-      "priceNow": 6050,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2026-11-29"
     },
     {
       "route": "Bridgetown to San Juan",
@@ -221,6 +210,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-31"
+    },
+    {
+      "route": "San Juan to Bridgetown",
+      "origin": "San Juan",
+      "dates": "FEB 6 → 16, 2027",
+      "ship": "SILVER SHADOW",
+      "priceFrom": null,
+      "priceNow": 4450,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-02-06"
     }
   ]
 }
