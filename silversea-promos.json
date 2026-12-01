@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:10:51.101Z",
+  "updatedAt": "2026-12-01T04:33:51.280Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -75,17 +75,6 @@
       "ship": "SILVER WHISPER",
       "priceFrom": null,
       "priceNow": 4150,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-02-14"
-    },
-    {
-      "route": "Singapore to Hong Kong",
-      "origin": "Singapore",
-      "dates": "FEB 14 → 28, 2027",
-      "ship": "SILVER MUSE",
-      "priceFrom": null,
-      "priceNow": 8250,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-14"
@@ -220,6 +209,17 @@
       "priceNow": 4450,
       "maxDiscount": 0,
       "label": "OFERTA",
+      "departureDate": "2027-02-06"
+    },
+    {
+      "route": "Miami, FL to Bridgetown",
+      "origin": "Miami, FL",
+      "dates": "FEB 6 → 18, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 8100,
+      "priceNow": 6075,
+      "maxDiscount": 25,
+      "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-02-06"
     }
   ]
