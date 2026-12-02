@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:10:55.240Z",
+  "updatedAt": "2026-12-02T05:39:50.405Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -36,17 +36,6 @@
       "departureDate": "2027-02-21"
     },
     {
-      "route": "Copenhagen to Copenhagen",
-      "origin": "Copenhagen",
-      "dates": "MAY 21 → JUN 5, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 11700,
-      "priceNow": 7605,
-      "maxDiscount": 35,
-      "label": "OFERTA · AHORRÁ 35%",
-      "departureDate": "2027-05-21"
-    },
-    {
       "route": "Lisbon to Barcelona",
       "origin": "Lisbon",
       "dates": "MAR 24 → APR 4, 2027",
@@ -56,6 +45,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-24"
+    },
+    {
+      "route": "Copenhagen to Copenhagen",
+      "origin": "Copenhagen",
+      "dates": "MAY 21 → JUN 5, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 11700,
+      "priceNow": 7605,
+      "maxDiscount": 35,
+      "label": "OFERTA · AHORRÁ 35%",
+      "departureDate": "2027-05-21"
     },
     {
       "route": "Miami, FL to Lisbon",
@@ -69,12 +69,12 @@
       "departureDate": "2028-03-24"
     },
     {
-      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
-      "origin": "Papeete (Tahiti)",
-      "dates": "FEB 14 → 21, 2027",
-      "ship": "SILVER WHISPER",
+      "route": "Singapore to Hong Kong",
+      "origin": "Singapore",
+      "dates": "FEB 14 → 28, 2027",
+      "ship": "SILVER MUSE",
       "priceFrom": null,
-      "priceNow": 4150,
+      "priceNow": 7750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-14"
@@ -157,8 +157,8 @@
       "departureDate": "2027-01-13"
     },
     {
-      "route": "San Cristóbal, Galapagos to San Cristóbal, Galapagos",
-      "origin": "San Cristóbal, Galapagos",
+      "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
+      "origin": "San Cristóbal, Galápagos",
       "dates": "JAN 16 → 23, 2027",
       "ship": "SILVER ORIGIN",
       "priceFrom": 48000,
