@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:53:13.543Z",
+  "updatedAt": "2026-12-03T10:05:31.697Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -41,7 +41,7 @@
       "dates": "MAR 24 → APR 4, 2027",
       "ship": "SILVER RAY",
       "priceFrom": null,
-      "priceNow": 5950,
+      "priceNow": 5850,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-24"
@@ -63,7 +63,7 @@
       "dates": "APR 13 → 25, 2027",
       "ship": "SILVER SHADOW",
       "priceFrom": null,
-      "priceNow": 5150,
+      "priceNow": 5450,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-04-13"
@@ -85,7 +85,7 @@
       "dates": "DEC 12 → 22, 2026",
       "ship": "SILVER WIND",
       "priceFrom": null,
-      "priceNow": 11000,
+      "priceNow": 33500,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2026-12-12"
@@ -118,7 +118,7 @@
       "dates": "JAN 8 → JUN 7, 2027",
       "ship": "SILVER DAWN",
       "priceFrom": null,
-      "priceNow": 116700,
+      "priceNow": 111800,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-08"
@@ -216,8 +216,8 @@
       "origin": "San Juan",
       "dates": "FEB 6 → 16, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": 6400,
-      "priceNow": 4800,
+      "priceFrom": 9500,
+      "priceNow": 7125,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-02-06"
