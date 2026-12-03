@@ -134,8 +134,10 @@
 
   <!-- === SECCIÓN 1b: EMBUDO DE COMISIONES === -->
   <h2 class="section-title">Flujo de comisiones 2026 <span class="section-sub">— acumulado Ene–Nov · RTS + RTSC</span></h2>
-  <div class="panel" style="margin-bottom:20px;">
-    <div id="chartEmbudo"></div>
+  <div style="display:flex;justify-content:center;margin-bottom:20px;">
+    <div class="panel" style="width:50%;min-width:340px;">
+      <div id="chartEmbudo"></div>
+    </div>
   </div>
 
   <!-- === SECCIÓN 2: NAVIERAS === -->
@@ -598,7 +600,7 @@ function renderEmbudo() {
     { label: "Tarifa comisionable",     value: 1852026, color: "#5b8dde" },
     { label: "Comisión de naviera",     value: 407162,  color: "#a78bfa" },
     { label: "Comisión de agencia",     value: 183225,  color: "#f59e0b" },
-    { label: "Neto empresa (RTS+RTSC)", value: 223937,  color: "#22d3a8" },
+    { label: "Neto empresa",            value: 223937,  color: "#22d3a8" },
     { label: "Comisión de ventas",      value: 68434,   color: "#2ba88a" },
     { label: "Resultado final",         value: 155503,  color: "#16a371" },
   ];
@@ -606,56 +608,33 @@ function renderEmbudo() {
   const wrap = document.getElementById("chartEmbudo");
   if (!wrap) return;
 
+  const W = 420, ROW = 56, GAP = 4;
+  const H = steps.length * ROW;
   const maxSqrt = Math.sqrt(steps[0].value);
-  // sqrt scale: compresses big values, expands small ones so all bars are readable
-  const minPct = 15, rangePct = 78;
+  const minW = 60, maxW = W;
 
-  wrap.innerHTML = "";
-  wrap.style.cssText = "width:100%;box-sizing:border-box;";
+  const widths = steps.map(s => minW + (maxW - minW) * Math.sqrt(s.value) / maxSqrt);
 
-  const tbl = document.createElement("table");
-  tbl.style.cssText = "width:100%;border-collapse:collapse;";
-
+  let svgRows = "";
   steps.forEach((step, i) => {
-    const pct = minPct + rangePct * (Math.sqrt(step.value) / maxSqrt);
-    const pctLabel = i > 0 ? (step.value / steps[0].value * 100).toFixed(1) + "%" : "";
+    const tw = widths[i];
+    const bw = i < steps.length - 1 ? widths[i+1] : widths[i];
+    const y0 = i * ROW + GAP;
+    const y1 = (i + 1) * ROW - GAP;
+    const cx = W / 2;
+    const pts = `${cx-tw/2},${y0} ${cx+tw/2},${y0} ${cx+bw/2},${y1} ${cx-bw/2},${y1}`;
+    const my = (y0 + y1) / 2 + 5;
 
-    const tr = document.createElement("tr");
-
-    // Label cell
-    const tdLbl = document.createElement("td");
-    tdLbl.style.cssText = "width:175px;padding:4px 10px 4px 0;text-align:right;font-size:12px;color:#94a3c4;white-space:nowrap;vertical-align:middle;";
-    tdLbl.textContent = step.label;
-    tr.appendChild(tdLbl);
-
-    // Bar cell
-    const tdBar = document.createElement("td");
-    tdBar.style.cssText = "padding:3px 0;vertical-align:middle;";
-
-    const barOuter = document.createElement("div");
-    barOuter.style.cssText = "width:100%;display:flex;justify-content:center;";
-
-    const bar = document.createElement("div");
-    bar.style.cssText = `width:${pct}%;height:44px;background:${step.color};opacity:0.9;border-radius:5px;display:flex;align-items:center;justify-content:center;`;
-
-    const val = document.createElement("span");
-    val.style.cssText = "font-size:13px;font-weight:700;color:#fff;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.4);";
-    val.textContent = "$ " + fmtMoney(step.value);
-    bar.appendChild(val);
-    barOuter.appendChild(bar);
-    tdBar.appendChild(barOuter);
-    tr.appendChild(tdBar);
-
-    // Pct cell
-    const tdPct = document.createElement("td");
-    tdPct.style.cssText = "width:52px;padding:4px 0 4px 10px;font-size:11px;color:#6b7ea0;white-space:nowrap;vertical-align:middle;";
-    tdPct.textContent = pctLabel;
-    tr.appendChild(tdPct);
-
-    tbl.appendChild(tr);
+    svgRows += `<polygon points="${pts}" fill="${step.color}" opacity="0.88"/>`;
+    svgRows += `<text x="${cx}" y="${my}" text-anchor="middle" fill="#fff" font-weight="700" font-size="13" font-family="-apple-system,sans-serif" style="text-shadow:0 1px 3px rgba(0,0,0,.5)">$ ${fmtMoney(step.value)}</text>`;
+    svgRows += `<text x="4" y="${my}" text-anchor="start" fill="#94a3c4" font-size="11" font-family="-apple-system,sans-serif">${step.label}</text>`;
+    if (i > 0) {
+      const pct = (step.value / steps[0].value * 100).toFixed(1) + "%";
+      svgRows += `<text x="${W-4}" y="${my}" text-anchor="end" fill="#6b7ea0" font-size="11" font-family="-apple-system,sans-serif">${pct}</text>`;
+    }
   });
 
-  wrap.appendChild(tbl);
+  wrap.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;">${svgRows}</svg>`;
 }
 
 renderEstadisticas();
