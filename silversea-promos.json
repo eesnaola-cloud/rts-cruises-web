@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:23:51.474Z",
+  "updatedAt": "2026-12-04T16:50:59.849Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -18,8 +18,8 @@
       "origin": "Seattle (Washington)",
       "dates": "MAY 27 → JUN 3, 2027",
       "ship": "SILVER WHISPER",
-      "priceFrom": 6200,
-      "priceNow": 5270,
+      "priceFrom": 4800,
+      "priceNow": 4080,
       "maxDiscount": 15,
       "label": "OFERTA · AHORRÁ 15%",
       "departureDate": "2027-05-27"
@@ -216,8 +216,8 @@
       "origin": "San Juan",
       "dates": "FEB 6 → 16, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": 9500,
-      "priceNow": 7125,
+      "priceFrom": 9100,
+      "priceNow": 6825,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-02-06"
