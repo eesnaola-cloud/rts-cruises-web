@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:11:40.894Z",
+  "updatedAt": "2026-12-05T17:00:39.333Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -41,7 +41,7 @@
       "dates": "MAR 24 → APR 4, 2027",
       "ship": "SILVER RAY",
       "priceFrom": null,
-      "priceNow": 5850,
+      "priceNow": 6550,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-24"
@@ -85,7 +85,7 @@
       "dates": "DEC 12 → 22, 2026",
       "ship": "SILVER WIND",
       "priceFrom": null,
-      "priceNow": 33500,
+      "priceNow": 11000,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2026-12-12"
@@ -190,17 +190,6 @@
       "departureDate": "2027-01-24"
     },
     {
-      "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
-      "origin": "San Cristóbal, Galápagos",
-      "dates": "JAN 30 → FEB 6, 2027",
-      "ship": "SILVER ORIGIN",
-      "priceFrom": null,
-      "priceNow": 12650,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-01-30"
-    },
-    {
       "route": "Hong Kong to Singapore",
       "origin": "Hong Kong",
       "dates": "JAN 31 → FEB 14, 2027",
@@ -218,6 +207,17 @@
       "ship": "SILVER SHADOW",
       "priceFrom": 9100,
       "priceNow": 6825,
+      "maxDiscount": 25,
+      "label": "OFERTA · AHORRÁ 25%",
+      "departureDate": "2027-02-06"
+    },
+    {
+      "route": "Miami, FL to Bridgetown",
+      "origin": "Miami, FL",
+      "dates": "FEB 6 → 18, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 8800,
+      "priceNow": 6600,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-02-06"
