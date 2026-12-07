@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:42:00.738Z",
+  "updatedAt": "2026-12-07T01:39:49.041Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -36,17 +36,6 @@
       "departureDate": "2027-05-27"
     },
     {
-      "route": "Lisbon to Barcelona",
-      "origin": "Lisbon",
-      "dates": "MAR 24 → APR 4, 2027",
-      "ship": "SILVER RAY",
-      "priceFrom": null,
-      "priceNow": 6250,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-03-24"
-    },
-    {
       "route": "Copenhagen to Copenhagen",
       "origin": "Copenhagen",
       "dates": "MAY 21 → JUN 5, 2027",
@@ -56,6 +45,17 @@
       "maxDiscount": 35,
       "label": "OFERTA · AHORRÁ 35%",
       "departureDate": "2027-05-21"
+    },
+    {
+      "route": "Lisbon to Barcelona",
+      "origin": "Lisbon",
+      "dates": "MAR 24 → APR 4, 2027",
+      "ship": "SILVER RAY",
+      "priceFrom": null,
+      "priceNow": 6250,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-03-24"
     },
     {
       "route": "Miami, FL to Lisbon",
