@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:48:43.283Z",
+  "updatedAt": "2026-12-08T03:25:35.766Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -58,17 +58,6 @@
       "departureDate": "2027-03-24"
     },
     {
-      "route": "Miami, FL to Lisbon",
-      "origin": "Miami, FL",
-      "dates": "MAR 24 → APR 8, 2028",
-      "ship": "SILVER DAWN",
-      "priceFrom": 6100,
-      "priceNow": 4575,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
-      "departureDate": "2028-03-24"
-    },
-    {
       "route": "Nice to Nice",
       "origin": "Nice",
       "dates": "APR 13 → 25, 2027",
@@ -78,6 +67,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-04-13"
+    },
+    {
+      "route": "Miami, FL to Lisbon",
+      "origin": "Miami, FL",
+      "dates": "MAR 24 → APR 8, 2028",
+      "ship": "SILVER DAWN",
+      "priceFrom": 6100,
+      "priceNow": 4575,
+      "maxDiscount": 25,
+      "label": "OFERTA · AHORRÁ 25%",
+      "departureDate": "2028-03-24"
     },
     {
       "route": "Puerto Williams to Puerto Williams",
