@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:37:08.811Z",
+  "updatedAt": "2026-12-08T20:14:03.035Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -29,10 +29,10 @@
       "origin": "Seattle (Washington)",
       "dates": "MAY 27 → JUN 3, 2027",
       "ship": "SILVER WHISPER",
-      "priceFrom": 4800,
-      "priceNow": 4200,
-      "maxDiscount": 13,
-      "label": "OFERTA · AHORRÁ 13%",
+      "priceFrom": 6800,
+      "priceNow": 5300,
+      "maxDiscount": 22,
+      "label": "OFERTA · AHORRÁ 22%",
       "departureDate": "2027-05-27"
     },
     {
@@ -40,10 +40,10 @@
       "origin": "Copenhagen",
       "dates": "MAY 21 → JUN 5, 2027",
       "ship": "SILVER SPIRIT",
-      "priceFrom": 11700,
-      "priceNow": 7700,
-      "maxDiscount": 34,
-      "label": "OFERTA · AHORRÁ 34%",
+      "priceFrom": 12100,
+      "priceNow": 9600,
+      "maxDiscount": 21,
+      "label": "OFERTA · AHORRÁ 21%",
       "departureDate": "2027-05-21"
     },
     {
@@ -52,7 +52,7 @@
       "dates": "MAR 24 → APR 4, 2027",
       "ship": "SILVER RAY",
       "priceFrom": null,
-      "priceNow": 6250,
+      "priceNow": 5850,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-24"
@@ -73,10 +73,10 @@
       "origin": "Miami, FL",
       "dates": "MAR 24 → APR 8, 2028",
       "ship": "SILVER DAWN",
-      "priceFrom": 6100,
+      "priceFrom": 7100,
       "priceNow": 4600,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
+      "maxDiscount": 35,
+      "label": "OFERTA · AHORRÁ 35%",
       "departureDate": "2028-03-24"
     },
     {
@@ -139,10 +139,10 @@
       "origin": "San Juan",
       "dates": "JAN 10 → 20, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": null,
-      "priceNow": 6050,
-      "maxDiscount": 0,
-      "label": "OFERTA",
+      "priceFrom": 13200,
+      "priceNow": 10700,
+      "maxDiscount": 19,
+      "label": "OFERTA · AHORRÁ 19%",
       "departureDate": "2027-01-10"
     },
     {
@@ -161,10 +161,10 @@
       "origin": "San Cristóbal, Galápagos",
       "dates": "JAN 16 → 23, 2027",
       "ship": "SILVER ORIGIN",
-      "priceFrom": 48000,
-      "priceNow": 45500,
-      "maxDiscount": 5,
-      "label": "OFERTA · AHORRÁ 5%",
+      "priceFrom": 38500,
+      "priceNow": 36000,
+      "maxDiscount": 6,
+      "label": "OFERTA · AHORRÁ 6%",
       "departureDate": "2027-01-16"
     },
     {
@@ -172,10 +172,10 @@
       "origin": "Puerto Williams",
       "dates": "JAN 24 → FEB 2, 2027",
       "ship": "SILVER WIND",
-      "priceFrom": 29100,
-      "priceNow": 26600,
-      "maxDiscount": 9,
-      "label": "OFERTA · AHORRÁ 9%",
+      "priceFrom": 24300,
+      "priceNow": 21800,
+      "maxDiscount": 10,
+      "label": "OFERTA · AHORRÁ 10%",
       "departureDate": "2027-01-24"
     },
     {
@@ -194,10 +194,10 @@
       "origin": "San Cristóbal, Galápagos",
       "dates": "JAN 30 → FEB 6, 2027",
       "ship": "SILVER ORIGIN",
-      "priceFrom": 45300,
+      "priceFrom": 36500,
       "priceNow": 34000,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
+      "maxDiscount": 7,
+      "label": "OFERTA · AHORRÁ 7%",
       "departureDate": "2027-01-30"
     },
     {
@@ -206,7 +206,7 @@
       "dates": "JAN 31 → FEB 14, 2027",
       "ship": "SILVER MUSE",
       "priceFrom": null,
-      "priceNow": 7250,
+      "priceNow": 7650,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-31"
@@ -216,10 +216,10 @@
       "origin": "San Juan",
       "dates": "FEB 6 → 16, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": 9100,
+      "priceFrom": 9300,
       "priceNow": 6800,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
       "departureDate": "2027-02-06"
     }
   ]
