@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:25:35.766Z",
+  "updatedAt": "2026-12-08T06:37:08.811Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -30,9 +30,9 @@
       "dates": "MAY 27 → JUN 3, 2027",
       "ship": "SILVER WHISPER",
       "priceFrom": 4800,
-      "priceNow": 4080,
-      "maxDiscount": 15,
-      "label": "OFERTA · AHORRÁ 15%",
+      "priceNow": 4200,
+      "maxDiscount": 13,
+      "label": "OFERTA · AHORRÁ 13%",
       "departureDate": "2027-05-27"
     },
     {
@@ -41,9 +41,9 @@
       "dates": "MAY 21 → JUN 5, 2027",
       "ship": "SILVER SPIRIT",
       "priceFrom": 11700,
-      "priceNow": 7605,
-      "maxDiscount": 35,
-      "label": "OFERTA · AHORRÁ 35%",
+      "priceNow": 7700,
+      "maxDiscount": 34,
+      "label": "OFERTA · AHORRÁ 34%",
       "departureDate": "2027-05-21"
     },
     {
@@ -74,7 +74,7 @@
       "dates": "MAR 24 → APR 8, 2028",
       "ship": "SILVER DAWN",
       "priceFrom": 6100,
-      "priceNow": 4575,
+      "priceNow": 4600,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2028-03-24"
@@ -162,9 +162,9 @@
       "dates": "JAN 16 → 23, 2027",
       "ship": "SILVER ORIGIN",
       "priceFrom": 48000,
-      "priceNow": 36000,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
+      "priceNow": 45500,
+      "maxDiscount": 5,
+      "label": "OFERTA · AHORRÁ 5%",
       "departureDate": "2027-01-16"
     },
     {
@@ -173,9 +173,9 @@
       "dates": "JAN 24 → FEB 2, 2027",
       "ship": "SILVER WIND",
       "priceFrom": 29100,
-      "priceNow": 21825,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
+      "priceNow": 26600,
+      "maxDiscount": 9,
+      "label": "OFERTA · AHORRÁ 9%",
       "departureDate": "2027-01-24"
     },
     {
@@ -195,7 +195,7 @@
       "dates": "JAN 30 → FEB 6, 2027",
       "ship": "SILVER ORIGIN",
       "priceFrom": 45300,
-      "priceNow": 33975,
+      "priceNow": 34000,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-01-30"
@@ -217,7 +217,7 @@
       "dates": "FEB 6 → 16, 2027",
       "ship": "SILVER SHADOW",
       "priceFrom": 9100,
-      "priceNow": 6825,
+      "priceNow": 6800,
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-02-06"
