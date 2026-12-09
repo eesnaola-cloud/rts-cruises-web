@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:29:07.150Z",
+  "updatedAt": "2026-12-09T23:19:40.059Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -19,7 +19,7 @@
       "dates": "FEB 21 → MAR 7, 2027",
       "ship": "SILVER WHISPER",
       "priceFrom": null,
-      "priceNow": 7750,
+      "priceNow": 8050,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-21"
@@ -40,10 +40,10 @@
       "origin": "Copenhagen",
       "dates": "MAY 21 → JUN 5, 2027",
       "ship": "SILVER SPIRIT",
-      "priceFrom": 12100,
-      "priceNow": 9600,
-      "maxDiscount": 21,
-      "label": "OFERTA · AHORRÁ 21%",
+      "priceFrom": 10200,
+      "priceNow": 7700,
+      "maxDiscount": 25,
+      "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-05-21"
     },
     {
@@ -74,7 +74,7 @@
       "dates": "MAR 7 → 19, 2027",
       "ship": "SILVER SPIRIT",
       "priceFrom": null,
-      "priceNow": 4750,
+      "priceNow": 5450,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-07"
@@ -85,7 +85,7 @@
       "dates": "APR 25 → MAY 5, 2027",
       "ship": "SILVER NOVA",
       "priceFrom": null,
-      "priceNow": 5950,
+      "priceNow": 6150,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-04-25"
@@ -150,10 +150,10 @@
       "origin": "San Juan",
       "dates": "JAN 10 → 20, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": 13200,
-      "priceNow": 10700,
-      "maxDiscount": 19,
-      "label": "OFERTA · AHORRÁ 19%",
+      "priceFrom": null,
+      "priceNow": 6050,
+      "maxDiscount": 0,
+      "label": "OFERTA",
       "departureDate": "2027-01-10"
     },
     {
@@ -205,10 +205,10 @@
       "origin": "San Cristóbal, Galápagos",
       "dates": "JAN 30 → FEB 6, 2027",
       "ship": "SILVER ORIGIN",
-      "priceFrom": 36500,
-      "priceNow": 34000,
-      "maxDiscount": 7,
-      "label": "OFERTA · AHORRÁ 7%",
+      "priceFrom": null,
+      "priceNow": 12650,
+      "maxDiscount": 0,
+      "label": "OFERTA",
       "departureDate": "2027-01-30"
     },
     {
