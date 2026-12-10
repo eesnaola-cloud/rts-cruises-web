@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:57:59.270Z",
+  "updatedAt": "2026-12-10T08:40:40.344Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -12,6 +12,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2026-12-19"
+    },
+    {
+      "route": "Barcelona to Lisbon",
+      "origin": "Barcelona",
+      "dates": "APR 23 → MAY 5, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": null,
+      "priceNow": 5450,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-04-23"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -85,7 +96,7 @@
       "dates": "DEC 12 → 22, 2026",
       "ship": "SILVER WIND",
       "priceFrom": null,
-      "priceNow": 33500,
+      "priceNow": 11000,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2026-12-12"
@@ -118,7 +129,7 @@
       "dates": "JAN 8 → JUN 7, 2027",
       "ship": "SILVER DAWN",
       "priceFrom": null,
-      "priceNow": 111800,
+      "priceNow": 107000,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-08"
@@ -129,7 +140,7 @@
       "dates": "JAN 8 → 30, 2027",
       "ship": "SILVER DAWN",
       "priceFrom": null,
-      "priceNow": 12450,
+      "priceNow": 12750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-08"
@@ -210,17 +221,6 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-31"
-    },
-    {
-      "route": "San Juan to Bridgetown",
-      "origin": "San Juan",
-      "dates": "FEB 6 → 16, 2027",
-      "ship": "SILVER SHADOW",
-      "priceFrom": 9300,
-      "priceNow": 6800,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
-      "departureDate": "2027-02-06"
     }
   ]
 }
