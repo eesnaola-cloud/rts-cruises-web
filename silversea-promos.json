@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:19:40.059Z",
+  "updatedAt": "2026-12-10T04:57:59.270Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -58,17 +58,6 @@
       "departureDate": "2027-03-24"
     },
     {
-      "route": "Miami, FL to Lisbon",
-      "origin": "Miami, FL",
-      "dates": "MAR 24 → APR 8, 2028",
-      "ship": "SILVER DAWN",
-      "priceFrom": 7100,
-      "priceNow": 4600,
-      "maxDiscount": 35,
-      "label": "OFERTA · AHORRÁ 35%",
-      "departureDate": "2028-03-24"
-    },
-    {
       "route": "Bridgetown to Miami, FL",
       "origin": "Bridgetown",
       "dates": "MAR 7 → 19, 2027",
@@ -80,15 +69,15 @@
       "departureDate": "2027-03-07"
     },
     {
-      "route": "Athens (Piraeus) to Fusina (Venice)",
-      "origin": "Athens (Piraeus)",
-      "dates": "APR 25 → MAY 5, 2027",
-      "ship": "SILVER NOVA",
-      "priceFrom": null,
-      "priceNow": 6150,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-04-25"
+      "route": "Miami, FL to Lisbon",
+      "origin": "Miami, FL",
+      "dates": "MAR 24 → APR 8, 2028",
+      "ship": "SILVER DAWN",
+      "priceFrom": 7100,
+      "priceNow": 4600,
+      "maxDiscount": 35,
+      "label": "OFERTA · AHORRÁ 35%",
+      "departureDate": "2028-03-24"
     },
     {
       "route": "Puerto Williams to Puerto Williams",
@@ -221,6 +210,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-31"
+    },
+    {
+      "route": "San Juan to Bridgetown",
+      "origin": "San Juan",
+      "dates": "FEB 6 → 16, 2027",
+      "ship": "SILVER SHADOW",
+      "priceFrom": 9300,
+      "priceNow": 6800,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
+      "departureDate": "2027-02-06"
     }
   ]
 }
