@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:01:48.759Z",
+  "updatedAt": "2026-12-11T09:57:06.025Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -30,7 +30,7 @@
       "dates": "FEB 21 → MAR 7, 2027",
       "ship": "SILVER WHISPER",
       "priceFrom": null,
-      "priceNow": 8050,
+      "priceNow": 7750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-21"
@@ -74,7 +74,7 @@
       "dates": "MAR 7 → 19, 2027",
       "ship": "SILVER SPIRIT",
       "priceFrom": null,
-      "priceNow": 5450,
+      "priceNow": 4750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-07"
@@ -84,10 +84,10 @@
       "origin": "Miami, FL",
       "dates": "MAR 24 → APR 8, 2028",
       "ship": "SILVER DAWN",
-      "priceFrom": 7100,
-      "priceNow": 4600,
-      "maxDiscount": 35,
-      "label": "OFERTA · AHORRÁ 35%",
+      "priceFrom": 6900,
+      "priceNow": 4400,
+      "maxDiscount": 36,
+      "label": "OFERTA · AHORRÁ 36%",
       "departureDate": "2028-03-24"
     },
     {
