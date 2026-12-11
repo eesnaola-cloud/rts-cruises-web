@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:23:54.808Z",
+  "updatedAt": "2026-12-11T07:01:48.759Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -47,17 +47,6 @@
       "departureDate": "2027-05-27"
     },
     {
-      "route": "Copenhagen to Copenhagen",
-      "origin": "Copenhagen",
-      "dates": "MAY 21 → JUN 5, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 10200,
-      "priceNow": 7700,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
-      "departureDate": "2027-05-21"
-    },
-    {
       "route": "Lisbon to Barcelona",
       "origin": "Lisbon",
       "dates": "MAR 24 → APR 4, 2027",
@@ -67,6 +56,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-24"
+    },
+    {
+      "route": "Copenhagen to Copenhagen",
+      "origin": "Copenhagen",
+      "dates": "MAY 21 → JUN 5, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 10200,
+      "priceNow": 7700,
+      "maxDiscount": 25,
+      "label": "OFERTA · AHORRÁ 25%",
+      "departureDate": "2027-05-21"
     },
     {
       "route": "Bridgetown to Miami, FL",
