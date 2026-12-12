@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:22:33.293Z",
+  "updatedAt": "2026-12-12T06:59:35.994Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -47,17 +47,6 @@
       "departureDate": "2027-05-27"
     },
     {
-      "route": "Lisbon to Barcelona",
-      "origin": "Lisbon",
-      "dates": "MAR 24 → APR 4, 2027",
-      "ship": "SILVER RAY",
-      "priceFrom": null,
-      "priceNow": 5850,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-03-24"
-    },
-    {
       "route": "Copenhagen to Copenhagen",
       "origin": "Copenhagen",
       "dates": "MAY 21 → JUN 5, 2027",
@@ -67,6 +56,17 @@
       "maxDiscount": 25,
       "label": "OFERTA · AHORRÁ 25%",
       "departureDate": "2027-05-21"
+    },
+    {
+      "route": "Lisbon to Barcelona",
+      "origin": "Lisbon",
+      "dates": "MAR 24 → APR 4, 2027",
+      "ship": "SILVER RAY",
+      "priceFrom": null,
+      "priceNow": 5850,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-03-24"
     },
     {
       "route": "Bridgetown to Miami, FL",
@@ -80,15 +80,15 @@
       "departureDate": "2027-03-07"
     },
     {
-      "route": "Miami, FL to Lisbon",
-      "origin": "Miami, FL",
-      "dates": "MAR 24 → APR 8, 2028",
-      "ship": "SILVER DAWN",
-      "priceFrom": 6900,
-      "priceNow": 4400,
-      "maxDiscount": 36,
-      "label": "OFERTA · AHORRÁ 36%",
-      "departureDate": "2028-03-24"
+      "route": "Fusina (Venice) to Fusina (Venice)",
+      "origin": "Fusina (Venice)",
+      "dates": "OCT 15 → 24, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 9300,
+      "priceNow": 6800,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
+      "departureDate": "2027-10-15"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
