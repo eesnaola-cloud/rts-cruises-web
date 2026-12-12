@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:57:06.025Z",
+  "updatedAt": "2026-12-12T01:22:33.293Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -89,17 +89,6 @@
       "maxDiscount": 36,
       "label": "OFERTA · AHORRÁ 36%",
       "departureDate": "2028-03-24"
-    },
-    {
-      "route": "Puerto Williams to Puerto Williams",
-      "origin": "Puerto Williams",
-      "dates": "DEC 12 → 22, 2026",
-      "ship": "SILVER WIND",
-      "priceFrom": null,
-      "priceNow": 11000,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2026-12-12"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -221,6 +210,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-31"
+    },
+    {
+      "route": "San Juan to Bridgetown",
+      "origin": "San Juan",
+      "dates": "FEB 6 → 16, 2027",
+      "ship": "SILVER SHADOW",
+      "priceFrom": 13300,
+      "priceNow": 10800,
+      "maxDiscount": 19,
+      "label": "OFERTA · AHORRÁ 19%",
+      "departureDate": "2027-02-06"
     }
   ]
 }
