@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:59:35.994Z",
+  "updatedAt": "2026-12-12T10:22:39.292Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -30,7 +30,7 @@
       "dates": "FEB 21 → MAR 7, 2027",
       "ship": "SILVER WHISPER",
       "priceFrom": null,
-      "priceNow": 7750,
+      "priceNow": 6350,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-21"
@@ -107,21 +107,10 @@
       "dates": "JAN 6 → 15, 2027",
       "ship": "SILVER WIND",
       "priceFrom": null,
-      "priceNow": 16300,
+      "priceNow": 19400,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-06"
-    },
-    {
-      "route": "Los Angeles, California to Copenhagen",
-      "origin": "Los Angeles, California",
-      "dates": "JAN 8 → JUN 7, 2027",
-      "ship": "SILVER DAWN",
-      "priceFrom": null,
-      "priceNow": 107000,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-01-08"
     },
     {
       "route": "Los Angeles, California to Papeete (Tahiti)",
@@ -129,21 +118,10 @@
       "dates": "JAN 8 → 30, 2027",
       "ship": "SILVER DAWN",
       "priceFrom": null,
-      "priceNow": 12750,
+      "priceNow": 55400,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-08"
-    },
-    {
-      "route": "San Juan to Bridgetown",
-      "origin": "San Juan",
-      "dates": "JAN 10 → 20, 2027",
-      "ship": "SILVER SHADOW",
-      "priceFrom": null,
-      "priceNow": 6050,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-01-10"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -221,6 +199,28 @@
       "maxDiscount": 19,
       "label": "OFERTA · AHORRÁ 19%",
       "departureDate": "2027-02-06"
+    },
+    {
+      "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
+      "origin": "San Cristóbal, Galápagos",
+      "dates": "FEB 6 → 13, 2027",
+      "ship": "SILVER ORIGIN",
+      "priceFrom": null,
+      "priceNow": 12550,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-02-06"
+    },
+    {
+      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
+      "origin": "Papeete (Tahiti)",
+      "dates": "FEB 7 → 14, 2027",
+      "ship": "SILVER WHISPER",
+      "priceFrom": null,
+      "priceNow": 4150,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-02-07"
     }
   ]
 }
