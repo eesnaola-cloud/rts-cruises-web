@@ -254,18 +254,21 @@ const DATA_2026_COBRADO = {
 };
 const MESES_COBRADO_DISPONIBLES = DATA_2026_COBRADO.total.length;
 
+// Valores base acordados con María Laura (Ene–Nov 2026, fuente: registros ML)
+const BASE_ML = {
+  ventas:   83760,   // Comisiones Claudia + 5% RTS Cruises
+  agencias: 174855,  // Comisiones pagadas a agencias
+  navieras: 428476,  // Comisión cobrada de navieras
+};
+
 const DATA_COMISIONES = {
   ssc_enUSD: [5173.21,9586.83,5906.94,4253.89,14091.68,23577.22,7722.11,3657.75,1695.73,5930.03,84],
   ssc_colL:  [0,9586.83,5906.94,4253.89,14091.68,23577.22,7722.11,3657.75,1695.73,5930.03,84],
-  // SSC col K = "40% s/Neto" (comisión pagada a Claudia)
   ssc_colK:  [4410.01,7238.44,4647.14,1605.82,12140.49,22334.02,1936.86,2807.35,1142.13,5930.03,84],
   rtsc_j:    [0,0,0,0,0,2142,7165.71,12514.4,15822.6,14264.98,31244.88],
   rtsc_l:    [0,0,0,0,0,2034.9,6807.43,11888.68,15031.47,13551.73,29682.64],
-  // RTSC col K = "5% Ventas" (comisión de venta pagada)
   rtsc_k:    [0,0,0,0,0,107.1,358.29,625.72,791.13,713.25,1562.24],
-  // SSC col 6 = "Com. Agt" (comisión pagada a agencias)
   ssc_comAgt:[13018.8,6160.6,11392.8,6492,19397.76,43220,0,6980,0,0,0],
-  // RTSC col 5 = "Com. Agencia" (comisión pagada a agencias)
   rtsc_comAgt:[0,0,0,0,0,0,9321.8,12331.52,18163,9683.6,27063.2],
 };
 const BENCH_AGENCIAS = {nov:266903,dic:291229};
@@ -331,24 +334,14 @@ const palette=["#3aa0ff","#22d3a8","#ffb84d","#ff5d6c","#a78bfa","#34d399","#f47
 function renderEstadisticas() {
   const n = MESES_COBRADO_DISPONIBLES;
 
-  // === Cards combinados ===
-  const combAgencias = DATA_COMISIONES.ssc_enUSD.slice(0,n).reduce((s,v)=>s+v,0)
-                     + DATA_COMISIONES.rtsc_j.slice(0,n).reduce((s,v)=>s+v,0);
-  const combVenta    = DATA_COMISIONES.ssc_colL.slice(0,n).reduce((s,v)=>s+v,0)
-                     + DATA_COMISIONES.rtsc_l.slice(0,n).reduce((s,v)=>s+v,0);
-  const totalCobradas = DATA_COMISIONES.ssc_colK.slice(0,n).reduce((s,v)=>s+v,0)
-                      + DATA_COMISIONES.rtsc_k.slice(0,n).reduce((s,v)=>s+v,0);
+  // === Cards — valores base acordados con María Laura (Ene–Nov 2026) ===
+  document.getElementById("kpi-comb-agencias").textContent  = "$ " + fmtMoney(BASE_ML.navieras);
+  document.getElementById("kpi-comb-venta").textContent     = "$ " + fmtMoney(BASE_ML.ventas);
+  document.getElementById("kpi-total-cobradas").textContent = "$ " + fmtMoney(BASE_ML.ventas);
+  document.getElementById("kpi-total-com-agt").textContent  = "$ " + fmtMoney(BASE_ML.agencias);
 
-  document.getElementById("kpi-comb-agencias").textContent = "$ " + fmtMoney(combAgencias);
-  document.getElementById("kpi-comb-venta").textContent    = "$ " + fmtMoney(combVenta);
-  document.getElementById("kpi-total-cobradas").textContent= "$ " + fmtMoney(totalCobradas);
-
-  const totalComAgt = DATA_COMISIONES.ssc_comAgt.slice(0,n).reduce((s,v)=>s+v,0)
-                    + DATA_COMISIONES.rtsc_comAgt.slice(0,n).reduce((s,v)=>s+v,0);
-  document.getElementById("kpi-total-com-agt").textContent = "$ " + fmtMoney(totalComAgt);
-
-  const pctAg = (combAgencias / BENCH_AGENCIAS.nov * 100).toFixed(1);
-  const pctVt = (combVenta    / BENCH_VENTA.nov    * 100).toFixed(1);
+  const pctAg = (BASE_ML.navieras / BENCH_AGENCIAS.nov * 100).toFixed(1);
+  const pctVt = (BASE_ML.ventas   / BENCH_VENTA.nov    * 100).toFixed(1);
   const pctAgEl = document.getElementById("kpi-comb-agencias-pct");
   const pctVtEl = document.getElementById("kpi-comb-venta-pct");
   const cls = pct => parseFloat(pct) >= 80 ? "delta up" : "delta down";
@@ -598,11 +591,11 @@ function renderEmbudo() {
   const steps = [
     { label: "Tarifa",                  value: 2018465, color: "#3aa0ff" },
     { label: "Tarifa comisionable",     value: 1852026, color: "#5b8dde" },
-    { label: "Comisión de naviera",     value: 407162,  color: "#a78bfa" },
-    { label: "Comisión de agencia",     value: 183225,  color: "#f59e0b" },
-    { label: "Neto empresa",            value: 223937,  color: "#22d3a8" },
-    { label: "Comisión de ventas",      value: 68434,   color: "#2ba88a" },
-    { label: "Resultado final",         value: 155503,  color: "#16a371" },
+    { label: "Comisión de naviera",     value: 428476,  color: "#a78bfa" },
+    { label: "Comisión de agencia",     value: 174855,  color: "#f59e0b" },
+    { label: "Neto empresa",            value: 253621,  color: "#22d3a8" },
+    { label: "Comisión de ventas",      value: 83760,   color: "#2ba88a" },
+    { label: "Resultado final",         value: 169861,  color: "#16a371" },
   ];
 
   const wrap = document.getElementById("chartEmbudo");
