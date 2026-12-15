@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:51:08.724Z",
+  "updatedAt": "2026-12-15T04:54:32.924Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -58,17 +58,6 @@
       "departureDate": "2027-05-21"
     },
     {
-      "route": "Fusina (Venice) to Fusina (Venice)",
-      "origin": "Fusina (Venice)",
-      "dates": "OCT 15 → 24, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 9300,
-      "priceNow": 6800,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
-      "departureDate": "2027-10-15"
-    },
-    {
       "route": "Bridgetown to Miami, FL",
       "origin": "Bridgetown",
       "dates": "MAR 7 → 19, 2027",
@@ -78,6 +67,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-07"
+    },
+    {
+      "route": "Fusina (Venice) to Fusina (Venice)",
+      "origin": "Fusina (Venice)",
+      "dates": "OCT 15 → 24, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 9300,
+      "priceNow": 6800,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
+      "departureDate": "2027-10-15"
     },
     {
       "route": "Fusina (Venice) to Civitavecchia (Rome)",
