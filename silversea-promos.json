@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:18:11.335Z",
+  "updatedAt": "2026-12-18T14:52:10.197Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -8,7 +8,7 @@
       "dates": "DEC 19 → 27, 2026",
       "ship": "SILVER SPIRIT",
       "priceFrom": null,
-      "priceNow": 4550,
+      "priceNow": 4750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2026-12-19"
@@ -40,11 +40,22 @@
       "origin": "Papeete (Tahiti)",
       "dates": "FEB 21 → MAR 7, 2027",
       "ship": "SILVER WHISPER",
-      "priceFrom": null,
-      "priceNow": 7750,
-      "maxDiscount": 0,
-      "label": "OFERTA",
+      "priceFrom": 17300,
+      "priceNow": 13800,
+      "maxDiscount": 20,
+      "label": "OFERTA · AHORRÁ 20%",
       "departureDate": "2027-02-21"
+    },
+    {
+      "route": "Fusina (Venice) to Fusina (Venice)",
+      "origin": "Fusina (Venice)",
+      "dates": "OCT 15 → 24, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 9300,
+      "priceNow": 6800,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
+      "departureDate": "2027-10-15"
     },
     {
       "route": "Fusina (Venice) to Civitavecchia (Rome)",
@@ -69,17 +80,6 @@
       "departureDate": "2027-05-21"
     },
     {
-      "route": "Fusina (Venice) to Fusina (Venice)",
-      "origin": "Fusina (Venice)",
-      "dates": "OCT 15 → 24, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 9300,
-      "priceNow": 6800,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
-      "departureDate": "2027-10-15"
-    },
-    {
       "route": "Bridgetown to Miami, FL",
       "origin": "Bridgetown",
       "dates": "MAR 7 → 19, 2027",
@@ -89,6 +89,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-07"
+    },
+    {
+      "route": "Barcelona to Barcelona",
+      "origin": "Barcelona",
+      "dates": "APR 14 → 24, 2027",
+      "ship": "SILVER RAY",
+      "priceFrom": null,
+      "priceNow": 4950,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-04-14"
     },
     {
       "route": "Athens (Piraeus) to Athens (Piraeus)",
@@ -205,21 +216,10 @@
       "origin": "San Juan",
       "dates": "FEB 6 → 16, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": 9300,
-      "priceNow": 6800,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
-      "departureDate": "2027-02-06"
-    },
-    {
-      "route": "Miami, FL to Bridgetown",
-      "origin": "Miami, FL",
-      "dates": "FEB 6 → 18, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 8500,
-      "priceNow": 6000,
-      "maxDiscount": 29,
-      "label": "OFERTA · AHORRÁ 29%",
+      "priceFrom": 13300,
+      "priceNow": 10800,
+      "maxDiscount": 19,
+      "label": "OFERTA · AHORRÁ 19%",
       "departureDate": "2027-02-06"
     }
   ]
