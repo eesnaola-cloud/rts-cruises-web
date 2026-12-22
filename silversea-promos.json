@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:57:17.312Z",
+  "updatedAt": "2026-12-22T15:44:42.063Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -8,7 +8,7 @@
       "dates": "APR 23 → MAY 5, 2027",
       "ship": "SILVER SPIRIT",
       "priceFrom": null,
-      "priceNow": 6450,
+      "priceNow": 5750,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-04-23"
@@ -23,6 +23,28 @@
       "maxDiscount": 26,
       "label": "OFERTA · AHORRÁ 26%",
       "departureDate": "2027-05-27"
+    },
+    {
+      "route": "Lisbon to Civitavecchia (Rome)",
+      "origin": "Lisbon",
+      "dates": "APR 6 → 16, 2027",
+      "ship": "SILVER NOVA",
+      "priceFrom": null,
+      "priceNow": 5350,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-04-06"
+    },
+    {
+      "route": "Lisbon to Barcelona",
+      "origin": "Lisbon",
+      "dates": "APR 13 → 23, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": null,
+      "priceNow": 4350,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-04-13"
     },
     {
       "route": "Fusina (Venice) to Fusina (Venice)",
@@ -40,10 +62,10 @@
       "origin": "Papeete (Tahiti)",
       "dates": "FEB 21 → MAR 7, 2027",
       "ship": "SILVER WHISPER",
-      "priceFrom": null,
-      "priceNow": 7750,
-      "maxDiscount": 0,
-      "label": "OFERTA",
+      "priceFrom": 17300,
+      "priceNow": 13800,
+      "maxDiscount": 20,
+      "label": "OFERTA · AHORRÁ 20%",
       "departureDate": "2027-02-21"
     },
     {
@@ -52,7 +74,7 @@
       "dates": "MAY 12 → 21, 2027",
       "ship": "SILVER RAY",
       "priceFrom": null,
-      "priceNow": 5350,
+      "priceNow": 5450,
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-05-12"
@@ -73,10 +95,10 @@
       "origin": "Bridgetown",
       "dates": "MAR 7 → 19, 2027",
       "ship": "SILVER SPIRIT",
-      "priceFrom": 10200,
-      "priceNow": 7700,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
+      "priceFrom": 9100,
+      "priceNow": 6600,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
       "departureDate": "2027-03-07"
     },
     {
@@ -113,15 +135,15 @@
       "departureDate": "2027-01-03"
     },
     {
-      "route": "Puerto Williams to King George Island",
-      "origin": "Puerto Williams",
-      "dates": "JAN 6 → 15, 2027",
-      "ship": "SILVER WIND",
-      "priceFrom": 24700,
-      "priceNow": 22200,
-      "maxDiscount": 10,
-      "label": "OFERTA · AHORRÁ 10%",
-      "departureDate": "2027-01-06"
+      "route": "Los Angeles, California to Papeete (Tahiti)",
+      "origin": "Los Angeles, California",
+      "dates": "JAN 8 → 30, 2027",
+      "ship": "SILVER DAWN",
+      "priceFrom": null,
+      "priceNow": 11550,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-01-08"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -133,28 +155,6 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-13"
-    },
-    {
-      "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
-      "origin": "San Cristóbal, Galápagos",
-      "dates": "JAN 16 → 23, 2027",
-      "ship": "SILVER ORIGIN",
-      "priceFrom": 38500,
-      "priceNow": 36000,
-      "maxDiscount": 6,
-      "label": "OFERTA · AHORRÁ 6%",
-      "departureDate": "2027-01-16"
-    },
-    {
-      "route": "Puerto Williams to King George Island",
-      "origin": "Puerto Williams",
-      "dates": "JAN 24 → FEB 2, 2027",
-      "ship": "SILVER WIND",
-      "priceFrom": 24300,
-      "priceNow": 21800,
-      "maxDiscount": 10,
-      "label": "OFERTA · AHORRÁ 10%",
-      "departureDate": "2027-01-24"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -194,21 +194,21 @@
       "origin": "San Juan",
       "dates": "FEB 6 → 16, 2027",
       "ship": "SILVER SHADOW",
-      "priceFrom": 9300,
-      "priceNow": 6800,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
+      "priceFrom": 7500,
+      "priceNow": 5000,
+      "maxDiscount": 33,
+      "label": "OFERTA · AHORRÁ 33%",
       "departureDate": "2027-02-06"
     },
     {
-      "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
-      "origin": "San Cristóbal, Galápagos",
-      "dates": "FEB 6 → 13, 2027",
-      "ship": "SILVER ORIGIN",
-      "priceFrom": 24200,
-      "priceNow": 21700,
-      "maxDiscount": 10,
-      "label": "OFERTA · AHORRÁ 10%",
+      "route": "Miami, FL to Bridgetown",
+      "origin": "Miami, FL",
+      "dates": "FEB 6 → 18, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 9100,
+      "priceNow": 6600,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
       "departureDate": "2027-02-06"
     },
     {
