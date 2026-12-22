@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:58:52.200Z",
+  "updatedAt": "2026-12-22T01:57:17.312Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -58,6 +58,17 @@
       "departureDate": "2027-05-12"
     },
     {
+      "route": "Copenhagen to Copenhagen",
+      "origin": "Copenhagen",
+      "dates": "MAY 21 → JUN 5, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 10200,
+      "priceNow": 7700,
+      "maxDiscount": 25,
+      "label": "OFERTA · AHORRÁ 25%",
+      "departureDate": "2027-05-21"
+    },
+    {
       "route": "Bridgetown to Miami, FL",
       "origin": "Bridgetown",
       "dates": "MAR 7 → 19, 2027",
@@ -89,28 +100,6 @@
       "maxDiscount": 24,
       "label": "OFERTA · AHORRÁ 24%",
       "departureDate": "2027-06-07"
-    },
-    {
-      "route": "Copenhagen to Copenhagen",
-      "origin": "Copenhagen",
-      "dates": "MAY 21 → JUN 5, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 10200,
-      "priceNow": 7700,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
-      "departureDate": "2027-05-21"
-    },
-    {
-      "route": "Civitavecchia (Rome) to Fusina (Venice)",
-      "origin": "Civitavecchia (Rome)",
-      "dates": "JUL 31 → AUG 7, 2027",
-      "ship": "SILVER RAY",
-      "priceFrom": 8600,
-      "priceNow": 5100,
-      "maxDiscount": 41,
-      "label": "OFERTA · AHORRÁ 41%",
-      "departureDate": "2027-07-31"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -221,6 +210,17 @@
       "maxDiscount": 10,
       "label": "OFERTA · AHORRÁ 10%",
       "departureDate": "2027-02-06"
+    },
+    {
+      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
+      "origin": "Papeete (Tahiti)",
+      "dates": "FEB 7 → 14, 2027",
+      "ship": "SILVER WHISPER",
+      "priceFrom": null,
+      "priceNow": 3150,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-02-07"
     }
   ]
 }
