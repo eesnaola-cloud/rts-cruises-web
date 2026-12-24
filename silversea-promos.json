@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:55:30.041Z",
+  "updatedAt": "2026-12-24T15:37:10.115Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -47,17 +47,6 @@
       "departureDate": "2027-04-13"
     },
     {
-      "route": "Fusina (Venice) to Fusina (Venice)",
-      "origin": "Fusina (Venice)",
-      "dates": "OCT 15 → 24, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 9300,
-      "priceNow": 6800,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
-      "departureDate": "2027-10-15"
-    },
-    {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
       "origin": "Papeete (Tahiti)",
       "dates": "FEB 21 → MAR 7, 2027",
@@ -67,6 +56,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-02-21"
+    },
+    {
+      "route": "Fusina (Venice) to Fusina (Venice)",
+      "origin": "Fusina (Venice)",
+      "dates": "OCT 15 → 24, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 9300,
+      "priceNow": 6800,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
+      "departureDate": "2027-10-15"
     },
     {
       "route": "Copenhagen to Copenhagen",
@@ -80,28 +80,6 @@
       "departureDate": "2027-05-21"
     },
     {
-      "route": "Barcelona to Barcelona",
-      "origin": "Barcelona",
-      "dates": "MAY 12 → 21, 2027",
-      "ship": "SILVER RAY",
-      "priceFrom": null,
-      "priceNow": 5750,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-05-12"
-    },
-    {
-      "route": "Bridgetown to Miami, FL",
-      "origin": "Bridgetown",
-      "dates": "MAR 7 → 19, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 8800,
-      "priceNow": 6300,
-      "maxDiscount": 28,
-      "label": "OFERTA · AHORRÁ 28%",
-      "departureDate": "2027-03-07"
-    },
-    {
       "route": "Athens (Piraeus) to Athens (Piraeus)",
       "origin": "Athens (Piraeus)",
       "dates": "JUN 7 → 16, 2027",
@@ -113,15 +91,26 @@
       "departureDate": "2027-06-07"
     },
     {
-      "route": "Fusina (Venice) to Civitavecchia (Rome)",
-      "origin": "Fusina (Venice)",
-      "dates": "OCT 28 → NOV 7, 2027",
-      "ship": "SILVER NOVA",
-      "priceFrom": 9500,
-      "priceNow": 7000,
-      "maxDiscount": 26,
-      "label": "OFERTA · AHORRÁ 26%",
-      "departureDate": "2027-10-28"
+      "route": "Bridgetown to Miami, FL",
+      "origin": "Bridgetown",
+      "dates": "MAR 7 → 19, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 8100,
+      "priceNow": 5600,
+      "maxDiscount": 31,
+      "label": "OFERTA · AHORRÁ 31%",
+      "departureDate": "2027-03-07"
+    },
+    {
+      "route": "Barcelona to Barcelona",
+      "origin": "Barcelona",
+      "dates": "MAY 12 → 21, 2027",
+      "ship": "SILVER RAY",
+      "priceFrom": null,
+      "priceNow": 5750,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-05-12"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -133,6 +122,17 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-01-03"
+    },
+    {
+      "route": "Los Angeles, California to Papeete (Tahiti)",
+      "origin": "Los Angeles, California",
+      "dates": "JAN 8 → 30, 2027",
+      "ship": "SILVER DAWN",
+      "priceFrom": null,
+      "priceNow": 11550,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-01-08"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -183,10 +183,10 @@
       "origin": "Miami, FL",
       "dates": "FEB 6 → 18, 2027",
       "ship": "SILVER SPIRIT",
-      "priceFrom": 9100,
-      "priceNow": 6600,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
+      "priceFrom": 8700,
+      "priceNow": 6200,
+      "maxDiscount": 29,
+      "label": "OFERTA · AHORRÁ 29%",
       "departureDate": "2027-02-06"
     },
     {
@@ -205,10 +205,10 @@
       "origin": "Miami, FL",
       "dates": "FEB 7 → 19, 2027",
       "ship": "SILVER RAY",
-      "priceFrom": 15200,
-      "priceNow": 12700,
-      "maxDiscount": 16,
-      "label": "OFERTA · AHORRÁ 16%",
+      "priceFrom": 11600,
+      "priceNow": 9100,
+      "maxDiscount": 22,
+      "label": "OFERTA · AHORRÁ 22%",
       "departureDate": "2027-02-07"
     },
     {
