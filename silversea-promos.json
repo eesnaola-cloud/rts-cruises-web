@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:39:26.333Z",
+  "updatedAt": "2026-12-26T14:49:51.134Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -91,6 +91,28 @@
       "departureDate": "2027-05-21"
     },
     {
+      "route": "Bridgetown to Miami, FL",
+      "origin": "Bridgetown",
+      "dates": "MAR 7 → 19, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 8100,
+      "priceNow": 5600,
+      "maxDiscount": 31,
+      "label": "OFERTA · AHORRÁ 31%",
+      "departureDate": "2027-03-07"
+    },
+    {
+      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
+      "origin": "Papeete (Tahiti)",
+      "dates": "FEB 7 → 14, 2027",
+      "ship": "SILVER WHISPER",
+      "priceFrom": null,
+      "priceNow": 3150,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-02-07"
+    },
+    {
       "route": "Miami, FL to Bridgetown",
       "origin": "Miami, FL",
       "dates": "FEB 7 → 19, 2027",
@@ -168,15 +190,15 @@
       "departureDate": "2027-02-06"
     },
     {
-      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
-      "origin": "Papeete (Tahiti)",
-      "dates": "FEB 7 → 14, 2027",
-      "ship": "SILVER WHISPER",
-      "priceFrom": null,
-      "priceNow": 3150,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-02-07"
+      "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
+      "origin": "San Cristóbal, Galápagos",
+      "dates": "FEB 6 → 13, 2027",
+      "ship": "SILVER ORIGIN",
+      "priceFrom": 24200,
+      "priceNow": 21700,
+      "maxDiscount": 10,
+      "label": "OFERTA · AHORRÁ 10%",
+      "departureDate": "2027-02-06"
     },
     {
       "route": "Bridgetown to Miami, FL",
@@ -199,28 +221,6 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-03-04"
-    },
-    {
-      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
-      "origin": "Papeete (Tahiti)",
-      "dates": "MAR 7 → 21, 2027",
-      "ship": "SILVER WHISPER",
-      "priceFrom": null,
-      "priceNow": 6250,
-      "maxDiscount": 0,
-      "label": "OFERTA",
-      "departureDate": "2027-03-07"
-    },
-    {
-      "route": "Bridgetown to Miami, FL",
-      "origin": "Bridgetown",
-      "dates": "MAR 7 → 19, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 8100,
-      "priceNow": 5600,
-      "maxDiscount": 31,
-      "label": "OFERTA · AHORRÁ 31%",
-      "departureDate": "2027-03-07"
     }
   ]
 }
