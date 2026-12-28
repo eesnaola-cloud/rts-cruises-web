@@ -1736,7 +1736,8 @@ let typingEl = null;
 function addTyping(){ typingEl=document.createElement('div');typingEl.className='typing';typingEl.innerHTML='<span></span><span></span><span></span>';chatBody.append(typingEl);chatBody.scrollTop=chatBody.scrollHeight;}
 function removeTyping(){ if(typingEl){typingEl.remove();typingEl=null;} }
 function addBubble(m){ const div=document.createElement('div');div.className=`bubble ${m.from}`;div.innerHTML=`${m.text}<span class="time">${m.t}</span>`;chatBody.append(div);chatBody.scrollTop=chatBody.scrollHeight;}
-script.forEach((m,i)=>{
+// La animación solo corre si el chat de muestra está en la página
+if (chatBody) script.forEach((m,i)=>{
   if(m.from==='in'&&i>0) setTimeout(()=>addTyping(),i*2600-500);
   setTimeout(()=>{removeTyping();addBubble(m);},i*2600+(m.from==='in'?700:0));
 });
