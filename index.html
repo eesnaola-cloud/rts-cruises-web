@@ -172,6 +172,9 @@ h3{font-size:clamp(17px,2vw,22px);}
 .itin-price .label{font-size:9.5px;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,.5);}
 .itin-price .value{font-family:var(--serif);font-size:17px;color:var(--gold-light);font-weight:700;}
 .itin-foot .btn{padding:9px 16px;font-size:10.5px;}
+.itin-btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;}
+.itin-dest a{color:inherit;}
+.itin-dest a:hover{text-decoration:underline;}
 .itin-more{text-align:center;margin-top:44px;}
 
 /* ── WHY RTS ── */
@@ -1325,6 +1328,22 @@ const MES_ES = ['','Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','
 
 let ALL_ITINS = [];
 let SHOWN = 12;
+// Salidas con página propia (las del catálogo de Meta): se leen de la planilla del catálogo
+let SALIDAS_CON_PAGINA = new Set();
+(function cargarSalidasConPagina() {
+  const cb = '__rtsSalidas';
+  window[cb] = (res) => {
+    try {
+      SALIDAS_CON_PAGINA = new Set((res.table.rows || []).map(r => r.c && r.c[0] && r.c[0].v).filter(Boolean));
+      if (ALL_ITINS.length) renderItins();
+    } catch (e) { console.warn('salidas con página:', e); }
+    delete window[cb];
+  };
+  const s = document.createElement('script');
+  s.src = 'https://docs.google.com/spreadsheets/d/1wGh42x9IxyNNL2Z-1PhDlWtwWliAtBAd_AIdnfSpCPo/gviz/tq?tqx=responseHandler:' + cb + ';out:json&headers=1&sheet=CATALOGO_META&tq=' + encodeURIComponent('select A');
+  s.async = true;
+  document.head.appendChild(s);
+})();
 
 function parseCSV(text) {
   // Format: first line is "chunk", second line is one big quoted cell with pipe-delimited rows separated by \n
@@ -1374,17 +1393,19 @@ function buildCard(it) {
 
   // Build price block — show original + discounted when promo applies
   const precioHtml = `<div class="itin-price"><div class="label">Desde</div><div class="value">${precio}</div></div>`;
+  const pagina = it.id && SALIDAS_CON_PAGINA.has(it.id) ? `salida.html?id=${encodeURIComponent(it.id)}` : '';
 
   return `
     <div class="itin-card${promo ? ' itin-card--promo' : ''}" style="background-image:url('${img}')">
       <span class="itin-badge">${navLabel}</span>
       ${promo ? `<span class="itin-promo-badge">TARIFA EN PROMOCIÓN</span>` : ''}
       <div class="itin-body">
-        <div class="itin-dest">${dest}</div>
+        <div class="itin-dest">${pagina ? `<a href="${pagina}">${dest}</a>` : dest}</div>
         <div class="itin-meta"><span>🗓 ${fechaFmt}</span><span>⏱ ${it.duracion_dias} días</span><span>🌍 ${it.region}</span></div>
         <div class="itin-foot">
           ${precioHtml}
-          <a href="mailto:delfina.gorostiaga@rocatransport.com.ar,paloma.medina@rocatransport.com.ar?subject=${encodeURIComponent(`Consulta de itinerario: ${dest} con ${navLabel} - ${fechaFmt}`)}&amp;body=${encodeURIComponent(`Hola,\n\nUn cliente está interesado en el siguiente itinerario:\n\nNaviera: ${navLabel}\nRuta: ${dest}\nFecha de salida: ${fechaFmt}\nDuración: ${it.duracion_dias} días\nRegión: ${it.region}\nPrecio desde: ${precio}\n\nURL del itinerario en la naviera:\n${it.url || 'No disponible'}\n\nPor favor, confirmar disponibilidad y cotización.`)}" class="btn btn-gold" onclick="gtag('event','solicitud_cotizacion',{naviera:'${navLabel}',destino:'${dest}'})">SOLICITAR</a>
+          <div class="itin-btns"><a href="mailto:delfina.gorostiaga@rocatransport.com.ar,paloma.medina@rocatransport.com.ar?subject=${encodeURIComponent(`Consulta de itinerario: ${dest} con ${navLabel} - ${fechaFmt}`)}&amp;body=${encodeURIComponent(`Hola,\n\nUn cliente está interesado en el siguiente itinerario:\n\nNaviera: ${navLabel}\nRuta: ${dest}\nFecha de salida: ${fechaFmt}\nDuración: ${it.duracion_dias} días\nRegión: ${it.region}\nPrecio desde: ${precio}\n\nURL del itinerario en la naviera:\n${it.url || 'No disponible'}\n\nPor favor, confirmar disponibilidad y cotización.`)}" class="btn btn-gold" onclick="gtag('event','solicitud_cotizacion',{naviera:'${navLabel}',destino:'${dest}'})">SOLICITAR</a>
+          ${pagina ? `<a href="${pagina}" class="btn btn-outline itin-detail" onclick="(window.dataLayer=window.dataLayer||[]).push({event:'ver_detalle_salida',salida_id:'${it.id}'})">VER DETALLE</a>` : ''}</div>
         </div>
       </div>
     </div>`;
