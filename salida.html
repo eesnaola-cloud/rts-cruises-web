@@ -202,7 +202,8 @@ fbq('track','PageView');
   ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { UTM[k] = qp.get(k) || guardado('rts_' + k) || ''; if (qp.get(k)) guardado('rts_' + k, qp.get(k)); });
   var FBCLID = qp.get('fbclid') || '';
   if (FBCLID) guardado('rts_fbc', 'fb.1.' + Date.now() + '.' + FBCLID);
-  function ids() { return { vid: VID, fbp: cookie('_fbp'), fbc: cookie('_fbc') || guardado('rts_fbc'), fbclid: FBCLID, referrer: document.referrer.slice(0, 200), pagina: location.href.slice(0, 300) }; }
+  var UA_META = /FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent) ? '1' : '';
+  function ids() { return { app_meta: UA_META, vid: VID, fbp: cookie('_fbp'), fbc: cookie('_fbc') || guardado('rts_fbc'), fbclid: FBCLID, referrer: document.referrer.slice(0, 200), pagina: location.href.slice(0, 300) }; }
   function aCRM(datos) {
     var body = new URLSearchParams(Object.assign({}, UTM, ids(), datos));
     return fetch(CRM_URL, { method: 'POST', mode: 'no-cors', body: body, keepalive: true });
@@ -330,7 +331,7 @@ fbq('track','PageView');
           '<button type="submit">Enviar consulta</button><p class="mail-msg" id="mail-msg" hidden></p>' +
         '</form>' +
         '<p class="alt">¿Preferís tu propio correo? <a href="' + esc(mailto) + '">Mandanos un mail</a></p>' +
-        '<div class="rita"><div class="av">R</div><div><b>Rita</b> te responde al instante por WhatsApp. <b>Delfina y Paloma</b>, del equipo de RTS, te confirman disponibilidad y precio final.</div></div>' +
+        '<div class="rita"><div class="av">R</div><div><b>Rita</b> está disponible 24/7</div></div>' +
         '<p class="code">Código de salida: <b>' + esc(s.id) + '</b></p>' +
         '<div class="trust"><span>✓ Más de 25 años en cruceros de lujo</span><span>✓ Asesoramiento en español</span></div>' +
       '</aside></main>' +
