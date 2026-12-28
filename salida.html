@@ -142,7 +142,8 @@ footer a{text-decoration:underline}
   .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(11,28,61,.12);align-items:center;gap:10px}
   .mobile-cta .p{flex:1;font-size:12px;color:var(--grey-600)}
   .mobile-cta .p b{display:block;font-size:18px;color:var(--navy);white-space:nowrap}
-  .mobile-cta .btn-cta{width:auto;padding:13px 16px;font-size:15px}
+  .mobile-cta .btn-wa{width:auto;padding:13px 18px;font-size:15px}
+  .mobile-cta .mail-m{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;border:1.5px solid var(--navy);border-radius:12px;color:var(--navy);background:#fff}
   body.has-cta{padding-bottom:84px}
 }
 </style>
@@ -189,6 +190,7 @@ fbq('track','PageView');
   // Visitas y consultas: se registran en el CRM (n8n). Las consultas llegan por mail a Delfina y Paloma
   var CRM_URL = 'https://eesnaolarts.app.n8n.cloud/webhook/rts-cotizacion-web';
   var MAILS = 'delfina.gorostiaga@rocatransport.com.ar,paloma.medina@rocatransport.com.ar';
+  var WA = '5491125447248';
 
   // Identificadores del visitante, para unir sus visitas con el contacto cuando deja sus datos
   function cookie(n) { var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; }
@@ -277,6 +279,7 @@ fbq('track','PageView');
     var desembarque = partes[1] || embarque;
     var fotos = [s.image_link].concat(String(s.additional_image_link || '').split(',')).map(function (x) { return x.trim(); }).filter(Boolean);
     var sobre = String(s.description).replace(/\s*Escribinos por WhatsApp[^.]*\.?\s*$/i, '').trim();
+    var waUrl = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Hola Rita! Vi en la web el crucero ' + s.title + ' (código ' + s.id + ')');
     var mailto = 'mailto:' + MAILS + '?subject=' + encodeURIComponent('Consulta de disponibilidad: ' + s.title + ' (' + s.id + ')') + '&body=' + encodeURIComponent('Hola,\n\nQuiero verificar disponibilidad del crucero ' + s.title + ' (código ' + s.id + ').\n\nNombre:\nTeléfono:\nPasajeros:\n\nGracias.');
 
     document.title = (esDisney ? 'Disney · ' : marca + ' · ') + ruta + ' | RTS Cruises';
@@ -297,6 +300,7 @@ fbq('track','PageView');
 
     var incl = INCLUYE[marca] || [];
     var check = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C49A3C" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>';
+    var waIcon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>';
     var mailIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
 
     app.innerHTML =
@@ -309,11 +313,12 @@ fbq('track','PageView');
         '<h2>Sobre este viaje</h2><p class="about">' + esc(sobre) + '</p>' +
         itinHtml +
         (incl.length ? '<h2>Qué incluye</h2><div class="incl">' + incl.map(function (x) { return '<div>' + check + esc(x) + '</div>'; }).join('') + '</div><p class="incl-note">Los vuelos no están incluidos. Las condiciones exactas dependen de la tarifa: te las confirmamos con la cotización.</p>' : '') +
-        '<h2>Cómo reservar</h2><div class="steps"><div>Tocá “Verificar disponibilidad” y dejanos tu nombre y tu mail.</div><div>Te respondemos por mail con disponibilidad, categorías de cabina y el precio final.</div><div>Un asesor de RTS te acompaña con la reserva de principio a fin.</div></div>' +
+        '<h2>Cómo reservar</h2><div class="steps"><div>Escribinos por WhatsApp o dejanos tu nombre y tu mail.</div><div>Te confirmamos disponibilidad, categorías de cabina y el precio final.</div><div>Un asesor de RTS te acompaña con la reserva de principio a fin.</div></div>' +
       '</div>' +
       '<aside class="card price-box"><small>Desde, por persona en base doble</small><div class="price">USD ' + fmtNum(precio) + '</div>' +
         '<p class="price-note">' + (esDisney ? 'Incluye impuestos. Con chicos, la tarifa depende de la cantidad de pasajeros y sus edades.' : 'Precio aproximado, sujeto a disponibilidad.') + '</p>' +
-        '<button class="btn-cta" id="mail-open" type="button">' + mailIcon + 'Verificar disponibilidad</button>' +
+        '<a class="btn-wa js-wa" href="' + esc(waUrl) + '" target="_blank" rel="noopener">' + waIcon + 'Consultar por WhatsApp</a>' +
+        '<button class="btn-mail" id="mail-open" type="button">' + mailIcon + 'Verificar disponibilidad por mail</button>' +
         '<form class="mail-form" id="mail-form" hidden>' +
           '<p class="form-intro">Dejanos tus datos y te respondemos por mail con disponibilidad y precio final.</p>' +
           '<input name="nombre" placeholder="Nombre y apellido" required maxlength="80" autocomplete="name">' +
@@ -323,13 +328,13 @@ fbq('track','PageView');
           '<input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">' +
           '<button type="submit">Enviar consulta</button><p class="mail-msg" id="mail-msg" hidden></p>' +
         '</form>' +
-        '<p class="alt">¿Preferís escribirnos directo? <a href="' + esc(mailto) + '">Mandanos un mail</a></p>' +
-        '<div class="rita"><div class="av">RTS</div><div><b>Delfina y Paloma</b>, del equipo de RTS, te confirman disponibilidad y precio final por mail.</div></div>' +
+        '<p class="alt">¿Preferís tu propio correo? <a href="' + esc(mailto) + '">Mandanos un mail</a></p>' +
+        '<div class="rita"><div class="av">R</div><div><b>Rita</b> te responde al instante por WhatsApp. <b>Delfina y Paloma</b>, del equipo de RTS, te confirman disponibilidad y precio final.</div></div>' +
         '<p class="code">Código de salida: <b>' + esc(s.id) + '</b></p>' +
         '<div class="trust"><span>✓ Más de 25 años en cruceros de lujo</span><span>✓ Asesoramiento en español</span></div>' +
       '</aside></main>' +
       '<section class="wrap similar" id="similares" hidden><h2>Otras salidas que te pueden interesar</h2><div class="sim-grid" id="sim-grid"></div></section>' +
-      '<div class="mobile-cta"><div class="p">Desde, por persona<b>USD ' + fmtNum(precio) + '</b></div><button class="btn-cta mail-m" type="button">Verificar disponibilidad</button></div>';
+      '<div class="mobile-cta"><div class="p">Desde, por persona<b>USD ' + fmtNum(precio) + '</b></div><a class="btn-wa js-wa" href="' + esc(waUrl) + '" target="_blank" rel="noopener">WhatsApp</a><button class="mail-m" type="button" aria-label="Verificar disponibilidad por mail">' + mailIcon + '</button></div>';
     document.body.classList.add('has-cta');
 
     // Itinerario desplegable
@@ -352,13 +357,20 @@ fbq('track','PageView');
     // Visita al CRM: una vez por día por visitante y salida
     var clave = 'rts_vis_' + s.id + '_' + new Date().toISOString().slice(0, 10);
     if (!guardado(clave)) { guardado(clave, '1'); aCRM({ tipo: 'visita', id: s.id, naviera: marca, precio: String(precio) }).catch(function () {}); }
+    Array.prototype.forEach.call(document.querySelectorAll('.js-wa'), function (a) {
+      a.addEventListener('click', function () {
+        if (window.fbq) fbq('track', 'Contact', { content_ids: [s.id], content_type: 'product' });
+        window.dataLayer.push({ event: 'consulta_whatsapp', salida_id: s.id, naviera: marca });
+        aCRM({ tipo: 'whatsapp', id: s.id, naviera: marca, precio: String(precio) }).catch(function () {});
+      });
+    });
 
     // Cotización por mail
     var mf = document.getElementById('mail-form'), mm = document.getElementById('mail-msg');
     var abierto = false;
     function abrir() {
       mf.hidden = false; mf.querySelector('input').focus();
-      if (!abierto) { abierto = true; if (window.fbq) fbq('track', 'Contact', { content_ids: [s.id], content_type: 'product' }); window.dataLayer.push({ event: 'verificar_disponibilidad', salida_id: s.id, naviera: marca }); }
+      if (!abierto) { abierto = true; window.dataLayer.push({ event: 'verificar_disponibilidad_mail', salida_id: s.id, naviera: marca }); }
     }
     document.getElementById('mail-open').addEventListener('click', abrir);
     document.querySelector('.mail-m').addEventListener('click', function () { abrir(); mf.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
