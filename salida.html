@@ -272,7 +272,7 @@ fbq('track','PageView');
         var sea = d[2] === 'Navegación';
         var hor = [d[4] ? 'Llegada ' + d[4] : '', d[5] ? 'Salida ' + d[5] : ''].filter(Boolean).join(' · ');
         var izq = conFecha ? 'Día ' + esc(d[0] || i + 1) + '<span>' + esc(fecha(d[1], false)) + '</span>' : 'Escala ' + (i + 1);
-        return '<li class="' + (sea ? 'sea' : '') + '"><div class="d">' + izq + '</div><div><b>' + esc(d[2]) + (d[3] && !sea ? ', ' + esc(d[3]) : '') + '</b>' + (hor ? '<p>' + esc(hor) + '</p>' : '') + '</div></li>';
+        return '<li class="' + (sea ? 'sea' : '') + '"><div class="d">' + izq + '</div><div><b>' + esc(d[2]) + (d[3] && !sea && d[3] !== d[2] ? ', ' + esc(d[3]) : '') + '</b>' + (hor ? '<p>' + esc(hor) + '</p>' : '') + '</div></li>';
       }).join('') + '</ol>' + (dias.length > 6 ? '<button class="itin-more" id="itin-more" type="button">Ver itinerario completo (' + dias.length + (conFecha ? ' días' : ' escalas') + ')</button>' : '') +
         '<p class="itin-note">Itinerario sujeto a cambios por clima, condiciones de navegación o decisión de la naviera.' + (esDisney ? '' : ' Nombres de puertos según la naviera.') + '</p>';
     }
