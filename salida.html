@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WVDNKBT7');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crucero | RTS Cruises</title>
+<meta name="description" content="Itinerario completo, fotos y precio desde de este crucero de lujo. Verificá disponibilidad con RTS Cruises.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0B1C3D;--navy-deep:#071529;--gold:#C49A3C;--gold-light:#dab35e;--grey-100:#F6F7FA;--grey-200:#E7E9EF;--grey-600:#5c6478;--wa:#25d366;--serif:'Playfair Display',serif;--sans:'DM Sans',sans-serif}
+body{font-family:var(--sans);color:var(--navy);background:var(--grey-100);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+
+header{background:var(--navy-deep);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header img{height:44px;width:auto;object-fit:contain}
+header .back{font-size:14px;opacity:.85}
+header .back:hover{opacity:1}
+
+.hero{position:relative;height:min(60vh,540px);min-height:340px;background:var(--navy) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,21,41,.1) 30%,rgba(7,21,41,.85))}
+.hero-text{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;padding-bottom:52px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(4px)}
+.chip.gold{background:var(--gold)}
+.hero h1{font-family:var(--serif);font-size:clamp(30px,5vw,54px);line-height:1.1;font-weight:700}
+.hero p{margin-top:8px;font-size:17px;opacity:.9}
+
+.grid{display:grid;grid-template-columns:1fr 360px;gap:32px;margin-top:-32px;position:relative;z-index:3;align-items:start}
+.card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(11,28,61,.08)}
+.main{padding:28px}
+.mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:24px}
+.mosaic button{border:0;padding:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:var(--grey-200)}
+.mosaic button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.mosaic button:hover img{transform:scale(1.04)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--grey-200);border-radius:14px;margin-bottom:26px}
+.fact{padding:14px 16px;border-right:1px solid var(--grey-200)}
+.fact:last-child{border-right:0}
+.fact small{display:block;font-size:12px;color:var(--grey-600);text-transform:uppercase;letter-spacing:.05em}
+.fact b{font-size:16px}
+h2{font-family:var(--serif);font-size:24px;margin:26px 0 12px}
+.about{color:#33405a}
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+.incl div{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.incl svg{flex:none;margin-top:3px}
+.incl-note{font-size:13px;color:var(--grey-600);margin-top:10px}
+
+.itin{list-style:none;margin:6px 0 8px 7px;border-left:2px solid var(--grey-200)}
+.itin li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 0 12px 18px;position:relative;border-bottom:1px solid var(--grey-200)}
+.itin li::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--gold)}
+.itin li.sea::before{border-color:var(--grey-200)}
+.itin .d{font-weight:600;font-size:14px}
+.itin .d span{display:block;font-weight:400;color:var(--grey-600);font-size:12px}
+.itin b{font-size:15px}
+.itin p{font-size:13px;color:var(--grey-600);margin-top:2px}
+.itin li.sea b{font-weight:500;color:var(--grey-600)}
+.itin.short li:nth-child(n+6){display:none}
+.itin-more{background:none;border:1px solid var(--navy);color:var(--navy);border-radius:10px;padding:10px 16px;font-weight:600;font-size:14px;margin:6px 0}
+.itin-note{font-size:12px;color:var(--grey-600);margin-bottom:6px}
+.steps{counter-reset:s;display:grid;gap:10px}
+.steps div{counter-increment:s;display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.steps div::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+.price-box{padding:24px;position:sticky;top:20px}
+.price-box small{font-size:12px;color:var(--grey-600);text-transform:uppercase;letter-spacing:.05em}
+.price{font-family:var(--serif);font-size:40px;line-height:1.1;margin:4px 0}
+.price-note{font-size:13px;color:var(--grey-600);margin-bottom:18px}
+.btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;border-radius:12px;background:var(--wa);color:#fff;font-weight:700;font-size:16px;box-shadow:0 6px 18px rgba(37,211,102,.35);transition:transform .15s}
+.btn-wa:hover{transform:translateY(-1px)}
+.btn-mail{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:10px;padding:14px;border-radius:12px;background:#fff;color:var(--navy);border:1.5px solid var(--navy);font-weight:600;font-size:15px}
+.btn-mail:hover{background:var(--grey-100)}
+.mail-form{display:grid;gap:8px;margin-top:12px}
+.mail-form input,.mail-form select{padding:11px 12px;border:1px solid var(--grey-200);border-radius:10px;font:14px var(--sans);background:#fff;color:var(--navy)}
+.mail-form .hp{position:absolute;left:-9999px}
+.mail-form button{padding:12px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-weight:600;font-size:14px}
+.mail-form button:disabled{opacity:.6}
+.mail-msg{font-size:13px}
+.mail-msg.ok{color:#1d7a46}
+.mail-msg.err{color:#b3261e}
+.rita{display:flex;gap:12px;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--grey-200);font-size:14px;color:#33405a}
+.rita .av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--serif);font-weight:700;display:flex;align-items:center;justify-content:center}
+.code{font-size:12px;color:var(--grey-600);margin-top:12px}
+.code b{font-family:ui-monospace,monospace;color:var(--navy)}
+.trust{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:12px;color:var(--grey-600)}
+
+.similar{margin:48px auto 56px}
+.similar h2{margin-top:0}
+.sim-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sim{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(11,28,61,.06);transition:transform .2s}
+.sim:hover{transform:translateY(-3px)}
+.sim img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--grey-200)}
+.sim div{padding:14px 16px}
+.sim b{display:block;font-size:15px;line-height:1.3}
+.sim span{font-size:13px;color:var(--grey-600)}
+footer{background:var(--navy-deep);color:rgba(255,255,255,.7);text-align:center;font-size:13px;padding:28px 20px}
+footer a{text-decoration:underline}
+
+.state{max-width:560px;margin:80px auto;text-align:center;padding:0 20px}
+.state h1{font-family:var(--serif);font-size:30px;margin-bottom:10px}
+.state p{color:var(--grey-600);margin-bottom:22px}
+.state a{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--navy);color:#fff;font-weight:600}
+.skeleton{animation:pulse 1.2s ease-in-out infinite;background:var(--grey-200)}
+@keyframes pulse{50%{opacity:.5}}
+
+.lb{position:fixed;inset:0;z-index:50;background:rgba(7,21,41,.94);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:86vh;border-radius:8px}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:42px;padding:10px 18px}
+.lb .x{top:10px;right:10px}
+.lb .prev{left:6px}
+.lb .next{right:6px}
+
+.mobile-cta{display:none}
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr;margin-top:-20px}
+  .price-box{position:static}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .fact:nth-child(2){border-right:0}
+  .fact:nth-child(-n+2){border-bottom:1px solid var(--grey-200)}
+  .incl{grid-template-columns:1fr}
+  .sim-grid{grid-template-columns:1fr}
+  .itin li{grid-template-columns:78px 1fr;gap:10px}
+  .main{padding:20px}
+  .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(11,28,61,.12);align-items:center;gap:10px}
+  .mobile-cta .p{flex:1;font-size:12px;color:var(--grey-600)}
+  .mobile-cta .p b{display:block;font-size:18px;color:var(--navy);white-space:nowrap}
+  .mobile-cta .btn-wa{width:auto;padding:13px 14px;font-size:15px}
+  .mobile-cta .mail-m{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;border:1.5px solid var(--navy);border-radius:12px;color:var(--navy);background:#fff}
+  body.has-cta{padding-bottom:84px}
+}
+</style>
+<meta name="facebook-domain-verification" content="yf6yk0h4gz6b1u58iehfpbj1k5gc5q" />
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1166205235836185');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1166205235836185&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVDNKBT7" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header>
+  <div class="wrap">
+    <a href="/"><img src="logo-nav.png" alt="RTS Cruises"></a>
+    <a class="back" href="/#itinerarios">← Ver más cruceros</a>
+  </div>
+</header>
+
+<div id="app">
+  <div class="hero skeleton"></div>
+  <main class="wrap grid">
+    <div class="card main"><div class="skeleton" style="height:320px;border-radius:12px"></div></div>
+    <aside class="card price-box"><div class="skeleton" style="height:200px;border-radius:12px"></div></aside>
+  </main>
+</div>
+
+<footer>RTS Cruises · Más de 25 años en cruceros de lujo · Buenos Aires · <a href="privacidad.html">Privacidad</a></footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Cerrar">×</button><button class="prev" aria-label="Anterior">‹</button><img id="lb-img" alt=""><button class="next" aria-label="Siguiente">›</button></div>
+
+<script>
+(function () {
+  // Datos: planilla del catálogo (la misma que alimenta Meta y Rita), leída por código de salida
+  var SHEET = '1wGh42x9IxyNNL2Z-1PhDlWtwWliAtBAd_AIdnfSpCPo';
+  var WA = '5491125447248';
+  // Pedidos de cotización por mail: se reciben en n8n
+  var COTIZAR_URL = 'https://eesnaolarts.app.n8n.cloud/webhook/rts-cotizacion-web';
+
+  var params = new URLSearchParams(location.search);
+  var ID = (params.get('id') || '').trim().toUpperCase();
+  var app = document.getElementById('app');
+
+  var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  var MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  var INCLUYE = {
+    Silversea: ['Suite con servicio de mayordomo', 'Comidas en todos los restaurantes', 'Bebidas incluidas', 'Propinas incluidas', 'Excursiones en destinos seleccionados'],
+    Crystal: ['Comidas en todos los restaurantes', 'Bebidas incluidas', 'Propinas incluidas', 'Entretenimiento a bordo'],
+    Ponant: ['Comidas a bordo', 'Bebidas incluidas', 'Propinas incluidas', 'Salidas en zodiac en las expediciones'],
+    'Disney Cruise Line': ['Comidas en los restaurantes principales', 'Shows y entretenimiento Disney', 'Clubes para chicos y adolescentes', 'Piletas y actividades a bordo']
+  };
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function fmtNum(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  function fecha(f, largo) { var p = String(f || '').split('-'); if (p.length < 3) return ''; var m = +p[1] - 1; return largo ? (+p[2]) + ' de ' + MESES_L[m] + ' de ' + p[0] : (+p[2]) + ' ' + MESES[m] + (largo === false ? '' : ' ' + p[0]); }
+
+  // Consulta a la planilla con JSONP (gviz), así funciona desde cualquier dominio sin servidor
+  var n = 0;
+  function query(sheet, tq) {
+    return new Promise(function (resolve, reject) {
+      var cb = '__rts' + (++n);
+      var s = document.createElement('script');
+      var t = setTimeout(function () { cleanup(); reject(new Error('timeout')); }, 15000);
+      function cleanup() { clearTimeout(t); delete window[cb]; s.remove(); }
+      window[cb] = function (res) {
+        cleanup();
+        if (!res || res.status === 'error') return reject(new Error('query'));
+        var cols = res.table.cols.map(function (c, i) { return c.label || c.id || String(i); });
+        resolve((res.table.rows || []).map(function (r) {
+          var o = {}; r.c.forEach(function (c, i) { o[cols[i]] = c ? (c.f != null && typeof c.v !== 'string' ? c.f : c.v) : ''; }); return o;
+        }));
+      };
+      s.src = 'https://docs.google.com/spreadsheets/d/' + SHEET + '/gviz/tq?tqx=responseHandler:' + cb + ';out:json&headers=1&sheet=' + encodeURIComponent(sheet) + '&tq=' + encodeURIComponent(tq);
+      s.onerror = function () { cleanup(); reject(new Error('load')); };
+      document.head.appendChild(s);
+    });
+  }
+  function q(v) { return "'" + String(v).replace(/'/g, '') + "'"; }
+
+  function noEncontrada() {
+    document.title = 'Crucero no disponible | RTS Cruises';
+    app.innerHTML = '<div class="state"><h1>Esta salida ya no está disponible</h1><p>Puede que se haya completado o que haya cambiado la fecha. Mirá otras opciones en el buscador o escribile a Rita y te ayuda a encontrar algo parecido.</p><a href="/#itinerarios">Ver cruceros disponibles</a></div>';
+  }
+
+  if (!/^[A-Z0-9-]{4,60}$/.test(ID)) { noEncontrada(); return; }
+
+  Promise.all([
+    query('CATALOGO_META', 'select * where A = ' + q(ID) + ' limit 1'),
+    query('ITINERARIOS', 'select A, D where A = ' + q(ID) + ' limit 1').catch(function () { return []; })
+  ]).then(function (r) {
+    var s = r[0][0];
+    if (!s) return noEncontrada();
+    var dias = [];
+    try { dias = r[1][0] ? JSON.parse(r[1][0].dias || '[]') : []; } catch (e) { dias = []; }
+    render(s, dias);
+  }).catch(noEncontrada);
+
+  function render(s, dias) {
+    var marca = s.brand;
+    var esDisney = /disney/i.test(marca);
+    var precio = parseFloat(String(s.price)) || 0;
+    var titulo = String(s.title).split(' · ');
+    var ruta = titulo[1] || s.title;
+    var duracion = (String(s.title).match(/(\d+)\s*(días|noches)/) || [])[0] || '';
+    var nDias = (String(s.title).match(/(\d+)\s*días/) || [])[1];
+    if (!nDias && esDisney) { var nn = (String(s.title).match(/(\d+)\s*noches/) || [])[1]; if (nn) nDias = String(+nn + 1); }
+    var partes = ruta.split('→').map(function (x) { return x.trim(); });
+    var embarque = esDisney ? (String(s.description).match(/saliendo de ([^,.]+?) el /) || [])[1] || partes[0] : partes[0];
+    var desembarque = partes[1] || embarque;
+    var fotos = [s.image_link].concat(String(s.additional_image_link || '').split(',')).map(function (x) { return x.trim(); }).filter(Boolean);
+    var sobre = String(s.description).replace(/\s*Escribinos por WhatsApp[^.]*\.?\s*$/i, '').trim();
+    var msg = 'Hola Rita! Quiero verificar disponibilidad del crucero ' + s.title + ' (código ' + s.id + ')';
+    var waUrl = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+
+    document.title = (esDisney ? 'Disney · ' : marca + ' · ') + ruta + ' | RTS Cruises';
+
+    // Algunas navieras repiten el mismo día (por ejemplo al cruzar la línea de fecha): se muestra una sola vez
+    dias = dias.filter(function (d, i) { var p = dias[i - 1]; return !p || d[0] !== p[0] || d[1] !== p[1] || d[2] !== p[2]; });
+    var itinHtml = '';
+    if (dias.length) {
+      var conFecha = dias.some(function (d) { return d[1]; });
+      itinHtml = '<h2>Itinerario completo</h2><ol class="itin' + (dias.length > 6 ? ' short' : '') + '" id="itin">' + dias.map(function (d, i) {
+        var sea = d[2] === 'Navegación';
+        var hor = [d[4] ? 'Llegada ' + d[4] : '', d[5] ? 'Salida ' + d[5] : ''].filter(Boolean).join(' · ');
+        var izq = conFecha ? 'Día ' + esc(d[0] || i + 1) + '<span>' + esc(fecha(d[1], false)) + '</span>' : 'Escala ' + (i + 1);
+        return '<li class="' + (sea ? 'sea' : '') + '"><div class="d">' + izq + '</div><div><b>' + esc(d[2]) + (d[3] && !sea ? ', ' + esc(d[3]) : '') + '</b>' + (hor ? '<p>' + esc(hor) + '</p>' : '') + '</div></li>';
+      }).join('') + '</ol>' + (dias.length > 6 ? '<button class="itin-more" id="itin-more" type="button">Ver itinerario completo (' + dias.length + (conFecha ? ' días' : ' escalas') + ')</button>' : '') +
+        '<p class="itin-note">Itinerario sujeto a cambios por clima, condiciones de navegación o decisión de la naviera.' + (esDisney ? '' : ' Nombres de puertos según la naviera.') + '</p>';
+    }
+
+    var incl = INCLUYE[marca] || [];
+    var check = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C49A3C" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>';
+    var waIcon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>';
+    var mailIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
+
+    app.innerHTML =
+      '<section class="hero" style="background-image:url(\'' + esc(fotos[0]) + '\')"><div class="hero-text wrap">' +
+        '<div class="chips"><span class="chip gold">' + esc(esDisney ? 'Disney Cruise Line' : marca) + '</span>' + (s.custom_label_1 ? '<span class="chip">' + esc(s.custom_label_1) + '</span>' : '') + (duracion ? '<span class="chip">' + esc(duracion) + '</span>' : '') + '</div>' +
+        '<h1>' + esc(ruta) + '</h1><p>Salida el ' + esc(fecha(s.fecha_salida, true)) + '</p></div></section>' +
+      '<main class="wrap grid"><div class="card main">' +
+        (fotos.length > 1 ? '<div class="mosaic">' + fotos.slice(0, 5).map(function (f, i) { return '<button data-i="' + i + '" aria-label="Ver foto ' + (i + 1) + '"><img src="' + esc(f) + '" alt="" loading="' + (i ? 'lazy' : 'eager') + '"></button>'; }).join('') + '</div>' : '') +
+        '<div class="facts"><div class="fact"><small>Salida</small><b>' + esc(fecha(s.fecha_salida)) + '</b></div><div class="fact"><small>Duración</small><b>' + esc(nDias ? nDias + ' días' : duracion || '—') + '</b></div><div class="fact"><small>Embarque</small><b>' + esc(embarque) + '</b></div><div class="fact"><small>Desembarque</small><b>' + esc(desembarque) + '</b></div></div>' +
+        '<h2>Sobre este viaje</h2><p class="about">' + esc(sobre) + '</p>' +
+        itinHtml +
+        (incl.length ? '<h2>Qué incluye</h2><div class="incl">' + incl.map(function (x) { return '<div>' + check + esc(x) + '</div>'; }).join('') + '</div><p class="incl-note">Los vuelos no están incluidos. Las condiciones exactas dependen de la tarifa: te las confirmamos con la cotización.</p>' : '') +
+        '<h2>Cómo reservar</h2><div class="steps"><div>Tocá “Verificar disponibilidad” y Rita te responde por WhatsApp, o pedí la cotización por mail.</div><div>Te confirmamos disponibilidad, categorías de cabina y el precio final.</div><div>Un asesor de RTS te acompaña con la reserva de principio a fin.</div></div>' +
+      '</div>' +
+      '<aside class="card price-box"><small>Desde, por persona en base doble</small><div class="price">USD ' + fmtNum(precio) + '</div>' +
+        '<p class="price-note">' + (esDisney ? 'Incluye impuestos. Con chicos, la tarifa depende de la cantidad de pasajeros y sus edades.' : 'Precio aproximado, sujeto a disponibilidad.') + '</p>' +
+        '<a class="btn-wa js-wa" href="' + esc(waUrl) + '" target="_blank" rel="noopener">' + waIcon + 'Verificar disponibilidad</a>' +
+        '<button class="btn-mail" id="mail-open" type="button">' + mailIcon + 'Recibir cotización por mail</button>' +
+        '<form class="mail-form" id="mail-form" hidden>' +
+          '<input name="nombre" placeholder="Nombre y apellido" required maxlength="80" autocomplete="name">' +
+          '<input name="email" type="email" placeholder="Email" required maxlength="120" autocomplete="email">' +
+          '<input name="telefono" type="tel" placeholder="Teléfono (opcional)" maxlength="40" autocomplete="tel">' +
+          '<select name="pasajeros"><option>2 pasajeros</option><option>1 pasajero</option><option>3 pasajeros</option><option>4 o más</option></select>' +
+          '<input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+          '<button type="submit">Enviar pedido de cotización</button><p class="mail-msg" id="mail-msg" hidden></p>' +
+        '</form>' +
+        '<div class="rita"><div class="av">R</div><div><b>Rita</b>, asistente de RTS. Responde al instante y te pasa todos los detalles.</div></div>' +
+        '<p class="code">Código de salida: <b>' + esc(s.id) + '</b></p>' +
+        '<div class="trust"><span>✓ Más de 25 años en cruceros de lujo</span><span>✓ Asesoramiento en español</span></div>' +
+      '</aside></main>' +
+      '<section class="wrap similar" id="similares" hidden><h2>Otras salidas que te pueden interesar</h2><div class="sim-grid" id="sim-grid"></div></section>' +
+      '<div class="mobile-cta"><div class="p">Desde, por persona<b>USD ' + fmtNum(precio) + '</b></div><a class="btn-wa js-wa" href="' + esc(waUrl) + '" target="_blank" rel="noopener">Verificar disponibilidad</a><button class="mail-m" type="button" aria-label="Cotización por mail">' + mailIcon + '</button></div>';
+    document.body.classList.add('has-cta');
+
+    // Itinerario desplegable
+    var itin = document.getElementById('itin'), more = document.getElementById('itin-more');
+    if (more) more.addEventListener('click', function () { var c = itin.classList.toggle('short'); more.textContent = c ? 'Ver itinerario completo (' + dias.length + ')' : 'Ver menos'; });
+
+    // Galería
+    var lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), cur = 0;
+    function show(i) { cur = (i + fotos.length) % fotos.length; lbImg.src = fotos[cur]; lb.classList.add('on'); }
+    Array.prototype.forEach.call(document.querySelectorAll('.mosaic button'), function (b) { b.addEventListener('click', function () { show(+b.dataset.i); }); });
+    lb.querySelector('.x').onclick = function () { lb.classList.remove('on'); };
+    lb.querySelector('.prev').onclick = function () { show(cur - 1); };
+    lb.querySelector('.next').onclick = function () { show(cur + 1); };
+    document.addEventListener('keydown', function (e) { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lb.classList.remove('on'); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+
+    // Medición: el código de salida es el mismo id del catálogo de Meta
+    var ev = { content_ids: [s.id], content_type: 'product', content_name: s.title, value: precio, currency: 'USD' };
+    if (window.fbq) fbq('track', 'ViewContent', ev);
+    (window.dataLayer = window.dataLayer || []).push({ event: 'view_salida', salida_id: s.id, naviera: marca, precio: precio });
+    Array.prototype.forEach.call(document.querySelectorAll('.js-wa'), function (a) {
+      a.addEventListener('click', function () {
+        if (window.fbq) fbq('track', 'Contact', { content_ids: [s.id], content_type: 'product' });
+        window.dataLayer.push({ event: 'verificar_disponibilidad', salida_id: s.id, naviera: marca });
+      });
+    });
+
+    // Cotización por mail
+    var mf = document.getElementById('mail-form'), mm = document.getElementById('mail-msg');
+    function abrir() { mf.hidden = false; mf.querySelector('input').focus(); }
+    document.getElementById('mail-open').addEventListener('click', abrir);
+    document.querySelector('.mail-m').addEventListener('click', function () { abrir(); mf.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    mf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var fd = new FormData(mf);
+      if (fd.get('web')) return;
+      var btn = mf.querySelector('button');
+      btn.disabled = true;
+      var body = new URLSearchParams({ id: s.id, crucero: s.title, precio: String(precio), nombre: fd.get('nombre'), email: fd.get('email'), telefono: fd.get('telefono') || '', pasajeros: fd.get('pasajeros'), pagina: location.href });
+      fetch(COTIZAR_URL, { method: 'POST', mode: 'no-cors', body: body }).then(function () {
+        mm.hidden = false; mm.className = 'mail-msg ok'; mm.textContent = '¡Listo! Recibimos tu pedido y te enviamos la cotización por mail.';
+        Array.prototype.forEach.call(mf.querySelectorAll('input,select'), function (x) { x.disabled = true; });
+        if (window.fbq) fbq('track', 'Lead', { content_ids: [s.id], content_type: 'product', value: precio, currency: 'USD' });
+        window.dataLayer.push({ event: 'solicitud_cotizacion', salida_id: s.id, naviera: marca });
+      }).catch(function () {
+        btn.disabled = false; mm.hidden = false; mm.className = 'mail-msg err'; mm.textContent = 'No pudimos enviar el pedido. Probá de nuevo o escribinos por WhatsApp.';
+      });
+    });
+
+    // Otras salidas del mismo continente
+    if (s.custom_label_1) {
+      var base = 'select A, B, F, H, Q where M = ' + q(s.custom_label_1) + ' and A != ' + q(s.id) + ' and Q >= ' + q(new Date().toISOString().slice(0, 10));
+      // Primero de la misma naviera y destino; si no hay, cualquier naviera del mismo destino
+      query('CATALOGO_META', base + ' and L = ' + q(s.custom_label_0) + ' order by Q limit 3').then(function (rows) {
+        return rows.length ? rows : query('CATALOGO_META', base + ' order by Q limit 3');
+      }).then(function (rows) {
+        if (!rows.length) return;
+        document.getElementById('sim-grid').innerHTML = rows.map(function (o) {
+          var t = String(o.title).split(' · ');
+          return '<a class="sim" href="salida.html?id=' + encodeURIComponent(o.id) + '"><img src="' + esc(o.image_link) + '" alt="" loading="lazy"><div><b>' + esc(t.slice(0, 2).join(' · ')) + '</b><span>' + esc(fecha(o.fecha_salida)) + ' · desde USD ' + fmtNum(parseFloat(o.price) || 0) + '</span></div></a>';
+        }).join('');
+        document.getElementById('similares').hidden = false;
+      }).catch(function () {});
+    }
+  }
+})();
+</script>
+</body>
+</html>
