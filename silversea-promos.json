@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:25:41.466Z",
+  "updatedAt": "2026-12-28T18:52:13.966Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -36,6 +36,17 @@
       "departureDate": "2027-04-06"
     },
     {
+      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
+      "origin": "Papeete (Tahiti)",
+      "dates": "FEB 21 → MAR 7, 2027",
+      "ship": "SILVER WHISPER",
+      "priceFrom": null,
+      "priceNow": 7750,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-02-21"
+    },
+    {
       "route": "Lisbon to Barcelona",
       "origin": "Lisbon",
       "dates": "APR 13 → 23, 2027",
@@ -49,13 +60,13 @@
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
       "origin": "Papeete (Tahiti)",
-      "dates": "FEB 21 → MAR 7, 2027",
+      "dates": "FEB 7 → 14, 2027",
       "ship": "SILVER WHISPER",
       "priceFrom": null,
-      "priceNow": 7750,
+      "priceNow": 4150,
       "maxDiscount": 0,
       "label": "OFERTA",
-      "departureDate": "2027-02-21"
+      "departureDate": "2027-02-07"
     },
     {
       "route": "Fusina (Venice) to Fusina (Venice)",
@@ -69,26 +80,15 @@
       "departureDate": "2027-10-15"
     },
     {
-      "route": "Papeete (Tahiti) to Papeete (Tahiti)",
-      "origin": "Papeete (Tahiti)",
-      "dates": "FEB 7 → 14, 2027",
-      "ship": "SILVER WHISPER",
+      "route": "Barcelona to Barcelona",
+      "origin": "Barcelona",
+      "dates": "APR 14 → 24, 2027",
+      "ship": "SILVER RAY",
       "priceFrom": null,
-      "priceNow": 3150,
+      "priceNow": 4950,
       "maxDiscount": 0,
       "label": "OFERTA",
-      "departureDate": "2027-02-07"
-    },
-    {
-      "route": "Athens (Piraeus) to Athens (Piraeus)",
-      "origin": "Athens (Piraeus)",
-      "dates": "JUN 7 → 16, 2027",
-      "ship": "SILVER NOVA",
-      "priceFrom": 10400,
-      "priceNow": 7900,
-      "maxDiscount": 24,
-      "label": "OFERTA · AHORRÁ 24%",
-      "departureDate": "2027-06-07"
+      "departureDate": "2027-04-14"
     },
     {
       "route": "Copenhagen to Copenhagen",
@@ -102,26 +102,37 @@
       "departureDate": "2027-05-21"
     },
     {
-      "route": "Bridgetown to Miami, FL",
-      "origin": "Bridgetown",
-      "dates": "MAR 7 → 19, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 8100,
-      "priceNow": 5600,
-      "maxDiscount": 31,
-      "label": "OFERTA · AHORRÁ 31%",
-      "departureDate": "2027-03-07"
+      "route": "Athens (Piraeus) to Fusina (Venice)",
+      "origin": "Athens (Piraeus)",
+      "dates": "APR 25 → MAY 5, 2027",
+      "ship": "SILVER NOVA",
+      "priceFrom": null,
+      "priceNow": 6150,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-04-25"
     },
     {
-      "route": "Miami, FL to Miami, FL",
-      "origin": "Miami, FL",
-      "dates": "DEC 18 → 29, 2027",
+      "route": "Athens (Piraeus) to Athens (Piraeus)",
+      "origin": "Athens (Piraeus)",
+      "dates": "JUN 7 → 16, 2027",
       "ship": "SILVER NOVA",
-      "priceFrom": 7700,
-      "priceNow": 6200,
-      "maxDiscount": 19,
-      "label": "OFERTA · AHORRÁ 19%",
-      "departureDate": "2027-12-18"
+      "priceFrom": 10400,
+      "priceNow": 7900,
+      "maxDiscount": 24,
+      "label": "OFERTA · AHORRÁ 24%",
+      "departureDate": "2027-06-07"
+    },
+    {
+      "route": "Nice to Fusina (Venice)",
+      "origin": "Nice",
+      "dates": "APR 25 → MAY 7, 2027",
+      "ship": "SILVER SHADOW",
+      "priceFrom": null,
+      "priceNow": 5250,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-04-25"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -194,10 +205,10 @@
       "origin": "San Cristóbal, Galápagos",
       "dates": "FEB 6 → 13, 2027",
       "ship": "SILVER ORIGIN",
-      "priceFrom": 24200,
-      "priceNow": 21700,
-      "maxDiscount": 10,
-      "label": "OFERTA · AHORRÁ 10%",
+      "priceFrom": null,
+      "priceNow": 12550,
+      "maxDiscount": 0,
+      "label": "OFERTA",
       "departureDate": "2027-02-06"
     },
     {
@@ -210,17 +221,6 @@
       "maxDiscount": 22,
       "label": "OFERTA · AHORRÁ 22%",
       "departureDate": "2027-02-07"
-    },
-    {
-      "route": "Bridgetown to Miami, FL",
-      "origin": "Bridgetown",
-      "dates": "FEB 26 → MAR 10, 2027",
-      "ship": "SILVER RAY",
-      "priceFrom": 9900,
-      "priceNow": 7400,
-      "maxDiscount": 25,
-      "label": "OFERTA · AHORRÁ 25%",
-      "departureDate": "2027-02-26"
     }
   ]
 }
