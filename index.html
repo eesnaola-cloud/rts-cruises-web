@@ -1396,7 +1396,7 @@ function buildCard(it) {
   const pagina = it.id && SALIDAS_CON_PAGINA.has(it.id) ? `salida.html?id=${encodeURIComponent(it.id)}` : '';
 
   return `
-    <div class="itin-card${promo ? ' itin-card--promo' : ''}" style="background-image:url('${img}')">
+    <div class="itin-card${promo ? ' itin-card--promo' : ''}"${pagina ? ` data-href="${pagina}" role="link" tabindex="0"` : ''} style="background-image:url('${img}')">
       <span class="itin-badge">${navLabel}</span>
       ${promo ? `<span class="itin-promo-badge">TARIFA EN PROMOCIÓN</span>` : ''}
       <div class="itin-body">
@@ -1410,6 +1410,18 @@ function buildCard(it) {
       </div>
     </div>`;
 }
+
+// Tocar la tarjeta abre el detalle de la salida (si tiene página); los botones siguen funcionando igual
+document.addEventListener('click', (e) => {
+  const card = e.target.closest('.itin-card[data-href]');
+  if (!card || e.target.closest('a,button')) return;
+  (window.dataLayer = window.dataLayer || []).push({ event: 'ver_detalle_salida', origen: 'tarjeta' });
+  if (e.metaKey || e.ctrlKey) window.open(card.dataset.href, '_blank'); else location.href = card.dataset.href;
+});
+document.addEventListener('keydown', (e) => {
+  const card = e.target.closest && e.target.closest('.itin-card[data-href]');
+  if (card && e.key === 'Enter') location.href = card.dataset.href;
+});
 
 function renderItins() {
   const region  = document.getElementById('f-region').value;
