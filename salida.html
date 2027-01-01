@@ -203,6 +203,12 @@ fbq('track','PageView');
   var FBCLID = qp.get('fbclid') || '';
   if (FBCLID) guardado('rts_fbc', 'fb.1.' + Date.now() + '.' + FBCLID);
   var UA_META = /FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent) ? '1' : '';
+  // Origen de la visita para el mensaje de WhatsApp (A: anuncio de Meta, S: Facebook/Instagram sin anuncio, W: otro). Manda el primero.
+  var esMetaSrc = /facebook|instagram|meta|^fb$|^ig$/i.test(UTM.utm_source);
+  var ORIG_NUEVO = (FBCLID || (esMetaSrc && /paid|cpc|ads/i.test(UTM.utm_medium))) ? 'A' : (esMetaSrc || UA_META || /facebook\.com|instagram\.com/i.test(document.referrer)) ? 'S' : '';
+  var ORIG = guardado('rts_orig') || (ORIG_NUEVO ? guardado('rts_orig', ORIG_NUEVO) : 'W');
+  // Referencia que viaja en el mensaje de WhatsApp: Rita la guarda en el CRM y une la conversación con las visitas
+  var REF = ORIG + '-' + VID.slice(1);
   function ids() { return { app_meta: UA_META, vid: VID, fbp: cookie('_fbp'), fbc: cookie('_fbc') || guardado('rts_fbc'), fbclid: FBCLID, referrer: document.referrer.slice(0, 200), pagina: location.href.slice(0, 300) }; }
   function aCRM(datos) {
     var body = new URLSearchParams(Object.assign({}, UTM, ids(), datos));
@@ -281,7 +287,7 @@ fbq('track','PageView');
     var desembarque = partes[1] || embarque;
     var fotos = [s.image_link].concat(String(s.additional_image_link || '').split(',')).map(function (x) { return x.trim(); }).filter(Boolean);
     var sobre = String(s.description).replace(/\s*Escribinos por WhatsApp[^.]*\.?\s*$/i, '').trim();
-    var waUrl = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Hola Rita! Vi en la web el crucero ' + s.title + ' (código ' + s.id + ')');
+    var waUrl = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Hola Rita! Vi en la web el crucero ' + s.title + ' (código ' + s.id + ' · ref ' + REF + ')');
     var mailto = 'mailto:' + MAILS + '?subject=' + encodeURIComponent('Consulta de disponibilidad: ' + s.title + ' (' + s.id + ')') + '&body=' + encodeURIComponent('Hola,\n\nQuiero verificar disponibilidad del crucero ' + s.title + ' (código ' + s.id + ').\n\nNombre:\nTeléfono:\nPasajeros:\n\nGracias.');
 
     document.title = (esDisney ? 'Disney · ' : marca + ' · ') + ruta + ' | RTS Cruises';
