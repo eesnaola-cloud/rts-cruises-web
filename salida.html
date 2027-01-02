@@ -190,6 +190,8 @@ fbq('track','PageView');
   var SHEET = '1wGh42x9IxyNNL2Z-1PhDlWtwWliAtBAd_AIdnfSpCPo';
   // Visitas y consultas: se registran en el CRM (n8n). Las consultas llegan por mail a Delfina y Paloma
   var CRM_URL = 'https://eesnaolarts.app.n8n.cloud/webhook/rts-cotizacion-web';
+  // Visitas y clics de WhatsApp: los guarda el script de la planilla del CRM, sin gastar ejecuciones de n8n. Vacío = todo va a n8n
+  var VISITAS_URL = 'https://script.google.com/macros/s/AKfycbxywKZsSbIRUp7uzJoE2zoI3bCmokLhcL3-zc-SnSo9VdupOQuAai_NgyzlhVnQvZ1W/exec';
   var MAILS = 'delfina.gorostiaga@rocatransport.com.ar,paloma.medina@rocatransport.com.ar';
   var WA = '5491125447248';
 
@@ -212,7 +214,7 @@ fbq('track','PageView');
   function ids() { return { app_meta: UA_META, vid: VID, fbp: cookie('_fbp'), fbc: cookie('_fbc') || guardado('rts_fbc'), fbclid: FBCLID, referrer: document.referrer.slice(0, 200), pagina: location.href.slice(0, 300) }; }
   function aCRM(datos) {
     var body = new URLSearchParams(Object.assign({}, UTM, ids(), datos));
-    return fetch(CRM_URL, { method: 'POST', mode: 'no-cors', body: body, keepalive: true });
+    return fetch(datos.tipo !== 'cotizacion' && VISITAS_URL || CRM_URL, { method: 'POST', mode: 'no-cors', body: body, keepalive: true });
   }
 
   var params = new URLSearchParams(location.search);
