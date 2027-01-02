@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:01:11.318Z",
+  "updatedAt": "2027-01-02T15:15:20.365Z",
   "source": "https://www.silversea.com/best-luxury-cruise-deals/save-up-to-40-percent.html",
   "promos": [
     {
@@ -73,10 +73,10 @@
       "origin": "Papeete (Tahiti)",
       "dates": "FEB 7 → 14, 2027",
       "ship": "SILVER WHISPER",
-      "priceFrom": 13200,
-      "priceNow": 9700,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
+      "priceFrom": null,
+      "priceNow": 3150,
+      "maxDiscount": 0,
+      "label": "OFERTA",
       "departureDate": "2027-02-07"
     },
     {
@@ -102,6 +102,17 @@
       "departureDate": "2027-05-21"
     },
     {
+      "route": "Miami, FL to Bridgetown",
+      "origin": "Miami, FL",
+      "dates": "FEB 6 → 18, 2027",
+      "ship": "SILVER SPIRIT",
+      "priceFrom": 9200,
+      "priceNow": 6700,
+      "maxDiscount": 27,
+      "label": "OFERTA · AHORRÁ 27%",
+      "departureDate": "2027-02-06"
+    },
+    {
       "route": "Nice to Fusina (Venice)",
       "origin": "Nice",
       "dates": "APR 25 → MAY 7, 2027",
@@ -111,17 +122,6 @@
       "maxDiscount": 0,
       "label": "OFERTA",
       "departureDate": "2027-04-25"
-    },
-    {
-      "route": "Miami, FL to Miami, FL",
-      "origin": "Miami, FL",
-      "dates": "DEC 18 → 29, 2027",
-      "ship": "SILVER NOVA",
-      "priceFrom": 7700,
-      "priceNow": 6200,
-      "maxDiscount": 19,
-      "label": "OFERTA · AHORRÁ 19%",
-      "departureDate": "2027-12-18"
     },
     {
       "route": "Papeete (Tahiti) to Papeete (Tahiti)",
@@ -179,17 +179,6 @@
       "departureDate": "2027-02-06"
     },
     {
-      "route": "Miami, FL to Bridgetown",
-      "origin": "Miami, FL",
-      "dates": "FEB 6 → 18, 2027",
-      "ship": "SILVER SPIRIT",
-      "priceFrom": 9200,
-      "priceNow": 6700,
-      "maxDiscount": 27,
-      "label": "OFERTA · AHORRÁ 27%",
-      "departureDate": "2027-02-06"
-    },
-    {
       "route": "San Cristóbal, Galápagos to San Cristóbal, Galápagos",
       "origin": "San Cristóbal, Galápagos",
       "dates": "FEB 6 → 13, 2027",
@@ -221,6 +210,17 @@
       "maxDiscount": 24,
       "label": "OFERTA · AHORRÁ 24%",
       "departureDate": "2027-02-26"
+    },
+    {
+      "route": "Singapore to Tokyo",
+      "origin": "Singapore",
+      "dates": "MAR 4 → 20, 2027",
+      "ship": "SILVER MOON",
+      "priceFrom": null,
+      "priceNow": 9350,
+      "maxDiscount": 0,
+      "label": "OFERTA",
+      "departureDate": "2027-03-04"
     }
   ]
 }
